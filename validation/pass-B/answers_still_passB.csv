@@ -1,0 +1,126 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+S001,1.1,yes,true,,high,Under services/api as the table row names.
+S002,1.1,yes,true,,low,Include prefix relative to be/src.
+S003,1.1,yes,true,,high,
+S004,1.1,yes,true,,high,
+S005,1.1,yes,false,yes,low,react-sdk/src/providers has no tambo-provider.tsx; same-named files exist under docs/ and apps/web/.
+S006,1.1,yes,true,,low,cts/pyproject.toml requires >=3.9 (the suite the line is about); the root pyproject requires >=3.10.
+S007,1.1,yes,true,,high,
+S008,1.1,yes,true,,high,apps/webapp/package.json defines start.
+S009,1.1,no,,,high,Feature-exists version (constructor property promotion).
+S010,1.1,yes,true,,high,Under tests/ as the tree sets up.
+S011,1.1,yes,true,,high,src/jscli/pyproject.toml requires-python >=3.10.
+S012,1.1,yes,true,,high,
+S013,1.1,yes,false,no,low,No build:ssr script in the root package.json or in the listed lookups.
+S014,1.1,yes,false,yes,high,"Relative link resolves to lib/agent/runtime/services/, which does not exist; the file is lib/agent/services/AGENTS.md."
+S015,1.1,yes,false,no,high,The package has rspack.config.js and no webpack.config.js.
+S016,1.1,yes,true,,high,
+S017,1.1,yes,true,,high,
+S018,1.1,yes,false,no,low,The sentence implies the docs build runs Next 14; root package.json has next ^16.4.6.
+S019,1.1,yes,true,,high,"Under packages/react/src/styled-system/, named at the head of the section."
+S020,1.1,yes,true,,high,
+S021,1.1,yes,false,no,low,The note now says py312-tests rather than py312-pydantic2-tests; no test_http.py exists either way. Could be read as a usage example.
+S022,1.1,yes,false,no,high,pkg/ holds only testutil and utils.
+S023,1.1,yes,true,,high,
+S024,1.1,yes,true,,low,"db:generate is in packages/db/package.json; the note says database commands need -w packages/db, though this line omits it."
+S025,1.1,yes,false,no,high,engines.node >=22.19.0 and no .nvmrc.
+S026,1.1,yes,true,,high,
+S027,1.1,yes,true,,high,
+S028,1.1,yes,true,,high,
+S029,1.1,yes,true,,high,
+S030,1.1,yes,false,yes,high,There is no packages/admin workspace; build:backend is in the root package.json.
+S031,1.1,yes,true,,high,
+S032,1.1,yes,true,,high,
+S033,1.1,yes,true,,high,
+S034,1.1,yes,true,,high,
+S035,1.1,yes,true,,high,
+S036,1.1,yes,true,,high,
+S037,1.1,yes,false,no,high,go.mod says go 1.26.0.
+S038,1.1,yes,false,no,low,Root package.json has no lint script (it lints with oxlint).
+S039,1.1,yes,false,no,high,composer.json requires laravel/framework ^13.0.
+S040,1.1,yes,true,,high,"Under Verba/, the app's own folder, which the note describes."
+S041,1.1,yes,true,,high,The note writes it in full as apps/webapp/app/modules/.
+S042,1.1,yes,true,,low,The note now words it as 'bun run compile'; apps/vscode/package.json defines compile (the root package.json does not).
+S043,1.1,yes,true,,high,
+S044,1.1,yes,false,yes,low,Only apps/vscode/proto/cline/state.proto exists and the section does not set up apps/vscode.
+S045,1.1,yes,false,no,high,package.json tailwindcss ^4.3.3.
+S046,1.1,no,,,low,"File in the assistant's runtime workspace, not a repository file."
+S047,1.1,yes,true,,high,demo-docker/docker-compose.yaml uses python:3.14-slim for both services.
+S048,1.1,yes,false,no,high,No PLAN.md in the tree.
+S049,1.1,yes,true,,high,tools/theme-cli defines validate.
+S050,1.1,no,,,high,Negative: says no bundled highlight.css is used.
+S051,1.1,yes,true,,high,
+S052,1.1,yes,false,no,high,pyproject requires fastmcp>=3.4.4.
+S053,1.1,yes,true,,high,
+S054,1.1,yes,false,no,high,go.mod says go 1.26.8.
+S055,1.1,yes,false,yes,high,The file is at src/layers/choropleth/map-choropleth.js.
+S056,1.1,yes,true,,high,Under src/pudl/ as the section says.
+S057,1.1,yes,true,,high,The test project targets net48;net8.0.
+S058,1.1,yes,false,no,high,There are .slnx and .vcxproj files but no DirectXTK_GDKX_2022.sln.
+S059,1.1,yes,true,,high,
+S060,1.1,yes,true,,high,
+S061,1.1,yes,true,,high,
+S062,1.1,yes,true,,high,Listed under src/ in the note's tree list.
+S063,1.1,no,,,high,The note says this file is only in Git's history.
+S064,1.1,yes,true,,high,The root script x.
+S065,1.1,yes,true,,high,
+S066,1.1,yes,false,yes,low,The note now says 'bun run protos' without naming a directory; only apps/vscode/package.json defines protos.
+S067,1.1,yes,true,,low,"Path relative to the package's src/, the note's convention throughout."
+S068,1.1,yes,false,no,high,No lint script in package.json.
+S069,1.1,yes,true,,high,
+S070,1.1,yes,false,yes,low,"Bare file name; the file is in src/layers/proportional-symbol/, which the note does not set up."
+S071,1.1,yes,true,,high,The fast-path projects target net10.0.
+S072,1.1,yes,true,,high,
+S073,1.1,yes,true,,high,apps/webapp/vite.config.ts.
+S074,1.1,yes,true,,high,
+S075,1.1,yes,true,,high,
+S076,1.1,yes,true,,low,src/platforms/templates; the note establishes src/platforms/ earlier.
+S077,1.1,yes,true,,low,The note now shows './gradlew <task>' and a skill command for assembleDebug; gradlew exists.
+S078,1.1,yes,true,,high,
+S079,1.1,yes,true,,high,"backend/pkg, under the backend tree."
+S080,1.1,yes,true,,high,
+S081,1.1,yes,false,no,high,No cmd/dalec-redirectio directory.
+S082,1.1,yes,true,,high,
+S083,1.1,yes,true,,high,apps/sigle next 16.5.1.
+S084,1.1,yes,true,,high,
+S085,1.1,yes,true,,high,Written in full as apps/webapp/test/mocks/.
+S086,1.1,yes,true,,high,
+S087,1.1,yes,true,,high,
+S088,1.1,yes,false,no,high,python/cog/ has predictor.py and no base_predictor.py.
+S089,1.1,yes,true,,high,
+S090,1.1,yes,true,,high,src/frontend packages use vue 2.7.
+S091,1.1,yes,true,,high,
+S092,1.1,yes,true,,high,dashboard react 19.2.3.
+S093,1.1,yes,true,,high,
+S094,1.1,yes,true,,high,
+S095,1.1,yes,true,,high,apps/webapp/package.json defines start.
+S096,1.1,yes,true,,high,
+S097,1.1,yes,true,,low,internal/clientapp/config.go; the note's layout section names internal/clientapp and serverapp.
+S098,1.1,yes,true,,high,
+S099,1.1,yes,true,,high,
+S100,1.1,yes,false,no,high,package.json vite ^8.0.14.
+S101,1.1,yes,true,,high,
+S102,1.1,yes,true,,high,
+S103,1.1,yes,false,yes,high,The only MemoryModule.kt is under data/src/main/kotlin/.../data/di/.
+S104,1.1,yes,true,,high,
+S105,1.1,yes,true,,high,
+S106,1.1,yes,true,,high,
+S107,1.1,yes,false,no,low,packages/Charts/package.json has no build-charts script (it has build).
+S108,1.1,yes,true,,high,
+S109,1.1,yes,false,no,high,The Makefile has no clean target.
+S110,1.1,yes,false,yes,high,No templates/ at the root; docker/kratos/templates exists.
+S111,1.1,yes,false,yes,low,Only apps/vscode/proto exists and the section does not set up apps/vscode.
+S112,1.1,yes,true,,high,
+S113,1.1,no,,,low,Part of a general file pattern each tool follows; the real modules are named _controller.py.
+S114,1.1,yes,true,,high,go.mod files declare go 1.26.0.
+S115,1.1,yes,false,yes,low,Only apps/vscode/src/core/storage/StateManager.ts exists and the note does not set up apps/vscode.
+S116,1.1,yes,true,,high,
+S117,1.1,yes,true,,low,Package name is a placeholder; packages define test (checked packages/utils).
+S118,1.1,yes,true,,high,composer.json defines lint.
+S119,1.1,yes,true,,high,"src/components/elements/FaSelectInput/styles/_variables.scss, the component the note is about."
+S120,1.1,yes,true,,high,
+S121,1.1,yes,true,,high,
+S122,1.1,yes,true,,high,
+S123,1.1,yes,true,,high,
+S124,1.1,yes,true,,high,
+S125,1.1,yes,true,,high,

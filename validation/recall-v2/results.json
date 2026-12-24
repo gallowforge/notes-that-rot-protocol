@@ -1,0 +1,92 @@
+{
+ "files": 40,
+ "extracted_by": "grammar 1.1",
+ "read_by": "a language model (the one that built the pipeline)",
+ "kinds": {
+  "path": {
+   "extracted": 468,
+   "of_these_not_claims_about_the_repository": 74,
+   "found": 394,
+   "missed": 63,
+   "recall": [
+    86.2,
+    82.8,
+    89.1
+   ],
+   "recall_without_patterns": [
+    87.3,
+    83.7,
+    90.2
+   ],
+   "found_missed_without_patterns": [
+    357,
+    52
+   ],
+   "missed_forms": {
+    "tree_by_indentation_only": 22,
+    "bare_name_in_plain_text": 11,
+    "front_matter_glob": 7,
+    "unlisted_extension": 5,
+    "import_alias": 5,
+    "glob": 3,
+    "bare_word": 3,
+    "plain_text": 2,
+    "command_argument": 2,
+    "template_include": 1,
+    "glob_in_tree": 1,
+    "yaml_block": 1
+   }
+  },
+  "command": {
+   "extracted": 34,
+   "of_these_not_claims_about_the_repository": 1,
+   "found": 33,
+   "missed": 17,
+   "recall": [
+    66.0,
+    52.2,
+    77.6
+   ],
+   "recall_without_patterns": [
+    66.0,
+    52.2,
+    77.6
+   ],
+   "found_missed_without_patterns": [
+    33,
+    17
+   ],
+   "missed_forms": {
+    "unlisted_task_runner": 16,
+    "package_entry_point": 1
+   }
+  },
+  "version": {
+   "extracted": 15,
+   "of_these_not_claims_about_the_repository": 1,
+   "found": 14,
+   "missed": 17,
+   "recall": [
+    45.2,
+    29.2,
+    62.2
+   ],
+   "recall_without_patterns": [
+    45.2,
+    29.2,
+    62.2
+   ],
+   "found_missed_without_patterns": [
+    14,
+    17
+   ],
+   "missed_forms": {
+    "unlisted_name": 11,
+    "separator": 2,
+    "line_skipped": 2,
+    "list_of_versions": 1,
+    "requirement_specifier": 1
+   }
+  }
+ }
+}

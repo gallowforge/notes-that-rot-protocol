@@ -1,0 +1,67 @@
+item,pass_A,pass_B,resolved,rule,reason
+C001,not_claim,cannot_tell,not_claim,2.1 case 7,"a version one feature needs, not the project's version"
+C009,true,false,true,2.2 version,package.json has react-native 0.75.4
+C019,false,true,true,"2.2 path, clear parent",the text marks the omission with dots; the folder lies under data-sync-service/src/test/kotlin
+C027,not_claim,true,not_claim,2.1 case 6,"runs an installed tool, no script of that name is claimed"
+C037,cannot_tell,false,cannot_tell,2.2 cannot_tell,no manifest states the version
+C041,cannot_tell,true,cannot_tell,2.2 cannot_tell,the alias comes from a template that setup fills in
+C057,false,not_claim,not_claim,2.1 case 2,a folder new files are to be written to
+C061,not_claim,true,true,"2.2 path, clear parent","two files in one word, both in shaders/"
+C081,cannot_tell,true,true,2.2 path,core is a submodule; the folder exists at the pinned commit (read by labeller B)
+C092,false,true,true,"2.2 path, clear parent","the section is about docs/lib/compose, where the file is"
+C101,cannot_tell,true,true,"2.2 path, clear parent","exists in the module the sentence names, in the submodule (read by labeller B)"
+C113,cannot_tell,false,false,2.2 false,no such folder in the submodule at the pinned commit (read by labeller B)
+C119,not_claim,true,true,2.2 path,"two files in one word, both exist from the note's folder"
+C139,true,false,false,2.2 make target,the Makefile of the named folder defines only build and dev
+C145,not_claim,true,not_claim,2.1 case 6,runs an installed tool
+C155,cannot_tell,true,true,2.2 version,bundle manifests require JavaSE-1.8 (read by labeller B)
+C160,true,not_claim,not_claim,2.1 case 6,"a version stamp of the rule text, in a comment"
+C161,false,not_claim,false,2.2 false,the note tells the reader to look into the folder and does not say it is local
+C181,false,true,true,"2.2 path, clear parent","the note names src/styles, where the file is"
+C182,true,false,false,2.2 make target,the Makefile of the named folder defines only build and dev
+C183,false,true,false,2.2 path,shortened without a mark; exists only under the Java source folders
+C188,cannot_tell,true,true,2.2 version,the submodule's build targets Java 11 (read by labeller B)
+C193,false,true,true,"2.2 path, clear parent","the section is about docs/lib/compose, where the file is"
+C196,cannot_tell,true,true,2.2 version,the project's target platform file points at Xtext 2.39
+C207,false,not_claim,not_claim,2.1 case 8,requirements copied from a general tutorial
+C212,not_claim,true,true,2.2 version,the named package depends on tailwindcss ^3.4.17
+C214,false,true,false,2.2 path,"exists only below packages/, which the note does not set up"
+C215,cannot_tell,true,true,"2.2 version, minimum",the one manifest that states a minimum says 1.88 (read by labeller B)
+C225,false,true,true,"2.2 path, clear parent",the note's tree shows ui/v2 under components
+C229,cannot_tell,true,true,2.2 version,package.json pins yarn 1.22.22
+C264,not_claim,true,true,2.2 path,"the text is a pattern, and folders match it"
+C267,not_claim,true,true,"2.2 path, clear parent","three files in one word, all in shaders/"
+C285,not_claim,true,true,2.2 path,"two files in one word, both exist"
+C293,not_claim,true,true,"2.2 path, clear parent","the text is a pattern below app/, and files match it"
+C294,not_claim,true,not_claim,2.1 case 6,runs an installed tool
+C325,not_claim,true,true,"2.1 case 5, 2.2 path",a prohibition; the folder exists from the folder the sentence is about
+C332,cannot_tell,true,true,2.2 version,the submodule keeps a Java 8 target (read by labeller B)
+C338,false,not_claim,not_claim,2.1 case 2,where new files are to go; not said to exist
+C340,false,not_claim,not_claim,2.1 case 3,"the note says the folder is in another, private repository"
+C341,cannot_tell,true,true,2.2 version,the app's project file sets Swift 6.0 (read by labeller B)
+C343,not_claim,cannot_tell,not_claim,2.1 case 3,the shell on the reader's machine
+C345,not_claim,true,not_claim,2.1 case 6,runs an installed tool
+C361,not_claim,true,true,2.2 path,a pattern relative to the component the sentence is about; files match it
+C377,cannot_tell,false,cannot_tell,none decides,"two versions written as alternatives, only one marked"
+C378,cannot_tell,true,cannot_tell,none decides,only a Dockerfile states the version
+C390,cannot_tell,true,true,2.2 version,package.json pins yarn 1.22.19 (read by labeller B)
+C394,cannot_tell,true,true,2.2 version,the project files target net10.0 (read by labeller B)
+S030,true,false,false,2.2 package script,the command names a workspace that does not exist; the script is in the root file
+S035,not_claim,true,not_claim,2.1 case 7,a range of supported versions
+S042,false,true,false,"5, example 7",a reader at the root gets an error; the note does not name the folder
+S046,true,not_claim,not_claim,2.1 case 3,a file in the assistant's working folder
+S047,not_claim,true,cannot_tell,none decides,only a demo compose file states the version
+S113,false,not_claim,not_claim,2.1 case 8,a general layout each tool should follow
+E006,real,not_real,not_real,3.1,the same commit rewrote the sentence to say that the file is gone
+E011,cannot_tell,not_real,cannot_tell,3.1 cannot_tell,the commit empties the dependency lists while the source still uses the framework
+E021,not_real,real,not_real,3.1 other,the path the note gives did not exist before this commit either; the folder had moved below apps/vscode earlier
+E025,not_real,real,not_real,3.1 other,the path the note gives did not exist before this commit either; the folder had moved below apps/vscode earlier
+E051,real,not_real,not_real,3.1,the same commit rewrote the sentence to say that these files were deleted
+E069,not_real,real,not_real,2.1 case 1,a naming rule for new files
+E070,real,not_real,not_real,3.1,the same commit rewrote the sentence to say how the site used to be published
+E072,real,not_real,not_real,3.1,the same commit rewrote the sentence to say how the site used to be published
+E075,real,not_real,not_real,3.1,"the same commit took the text out of this note. It put it into AGENTS.md, where it is still wrong: right by the study's rule for moved claims, wrong for the note the item names"
+E091,real,not_real,not_real,3.1,"the same commit took the text out of this note. It put it into an AGENTS.md, where it is still wrong: right by the study's rule for moved claims, wrong for the note the item names"
+E113,not_real,real,not_real,"2.1 case 1, 5 example 3",given as an example
+E131,real,not_real,not_real,3.1,the same commit changed the tree in the note to show the folder at its new place
+E132,real,not_real,not_real,3.1,"the same commit took the text out of this note. It put it into AGENTS.md, where it is still wrong: right by the study's rule for moved claims, wrong for the note the item names"

@@ -1,0 +1,7 @@
+The text, data and figures of this record are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code under pipeline/ and the .py files under validation/ are under the MIT licence (LICENSE-CODE.txt).
+
+The lists calibration_slice.txt and full_cohort.txt are derived from the dataset of Galster et al., A Dataset of Agentic AI Coding
+Tool Configurations (https://doi.org/10.1145/3805760.3814922), under its CC BY 4.0 licence.

@@ -1,0 +1,24 @@
+[project]
+name = "ntr"
+version = "0.1.0"
+description = "Notes That Rot: pipeline for measuring stale claims in coding-agent instruction files"
+authors = [{ name = "Ali Husain" }]
+requires-python = ">=3.12"
+dependencies = [
+    "lifelines>=0.30",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pathspec>=0.12",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

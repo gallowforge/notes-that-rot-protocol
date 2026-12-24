@@ -1,0 +1,2196 @@
+{
+ "grammar": "1.1",
+ "items": {
+  "claims": 420,
+  "events": 150,
+  "still": 125
+ },
+ "pass_A": {
+  "claims": {
+   "command/false": {
+    "labels": {
+     "false": 19,
+     "not_claim": 22,
+     "cannot_tell": 1,
+     "true": 2
+    },
+    "verdict_confirmed": {
+     "k": 19,
+     "n": 44,
+     "share": 0.4318,
+     "wilson95": [
+      0.2968,
+      0.5778
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 19,
+     "n": 21,
+     "share": 0.9048,
+     "wilson95": [
+      0.7109,
+      0.9735
+     ]
+    }
+   },
+   "command/nc": {
+    "labels": {
+     "not_claim": 16,
+     "cannot_tell": 2,
+     "false": 3,
+     "true": 1
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 4,
+     "n": 22,
+     "share": 0.1818,
+     "wilson95": [
+      0.0731,
+      0.3852
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 4,
+     "share": 0.75,
+     "wilson95": [
+      0.3006,
+      0.9544
+     ]
+    }
+   },
+   "command/true": {
+    "labels": {
+     "true": 44
+    },
+    "verdict_confirmed": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    }
+   },
+   "path/false": {
+    "labels": {
+     "false": 30,
+     "true": 6,
+     "not_claim": 43,
+     "cannot_tell": 1
+    },
+    "verdict_confirmed": {
+     "k": 30,
+     "n": 80,
+     "share": 0.375,
+     "wilson95": [
+      0.2769,
+      0.4845
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 30,
+     "n": 36,
+     "share": 0.8333,
+     "wilson95": [
+      0.6811,
+      0.9213
+     ]
+    }
+   },
+   "path/nc": {
+    "labels": {
+     "true": 1,
+     "false": 4,
+     "not_claim": 33,
+     "cannot_tell": 2
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 5,
+     "n": 40,
+     "share": 0.125,
+     "wilson95": [
+      0.0546,
+      0.2611
+     ]
+    },
+    "of_those_false": {
+     "k": 4,
+     "n": 5,
+     "share": 0.8,
+     "wilson95": [
+      0.3755,
+      0.9638
+     ]
+    }
+   },
+   "path/true": {
+    "labels": {
+     "true": 69,
+     "false": 10,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 69,
+     "n": 80,
+     "share": 0.8625,
+     "wilson95": [
+      0.7703,
+      0.9215
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 69,
+     "n": 79,
+     "share": 0.8734,
+     "wilson95": [
+      0.7824,
+      0.9298
+     ]
+    }
+   },
+   "version/false": {
+    "labels": {
+     "false": 13,
+     "not_claim": 22,
+     "true": 6,
+     "cannot_tell": 3
+    },
+    "verdict_confirmed": {
+     "k": 13,
+     "n": 44,
+     "share": 0.2955,
+     "wilson95": [
+      0.1816,
+      0.4422
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 13,
+     "n": 19,
+     "share": 0.6842,
+     "wilson95": [
+      0.4601,
+      0.8464
+     ]
+    }
+   },
+   "version/nc": {
+    "labels": {
+     "not_claim": 6,
+     "cannot_tell": 9,
+     "true": 7
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 7,
+     "n": 22,
+     "share": 0.3182,
+     "wilson95": [
+      0.1636,
+      0.5268
+     ]
+    },
+    "of_those_false": {
+     "k": 0,
+     "n": 7,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.3543
+     ]
+    }
+   },
+   "version/true": {
+    "labels": {
+     "true": 39,
+     "not_claim": 1,
+     "cannot_tell": 4
+    },
+    "verdict_confirmed": {
+     "k": 39,
+     "n": 44,
+     "share": 0.8864,
+     "wilson95": [
+      0.7602,
+      0.9505
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 39,
+     "n": 39,
+     "share": 1.0,
+     "wilson95": [
+      0.9103,
+      1.0
+     ]
+    }
+   }
+  },
+  "events": {
+   "command": {
+    "labels": {
+     "real": 41,
+     "not_real": 4
+    },
+    "real": {
+     "k": 41,
+     "n": 45,
+     "share": 0.9111,
+     "wilson95": [
+      0.7927,
+      0.9649
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2,
+     "generated_or_local": 1
+    }
+   },
+   "path": {
+    "labels": {
+     "real": 68,
+     "not_real": 7
+    },
+    "real": {
+     "k": 68,
+     "n": 75,
+     "share": 0.9067,
+     "wilson95": [
+      0.8197,
+      0.9541
+     ]
+    },
+    "why_not": {
+     "other": 2,
+     "not_a_claim": 5
+    }
+   },
+   "version": {
+    "labels": {
+     "real": 26,
+     "cannot_tell": 1,
+     "not_real": 3
+    },
+    "real": {
+     "k": 26,
+     "n": 30,
+     "share": 0.8667,
+     "wilson95": [
+      0.7032,
+      0.9469
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2
+    }
+   }
+  },
+  "missed_staleness": {
+   "path": {
+    "strata": {
+     "changed": {
+      "size": 20293,
+      "labelled": 16,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 9,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 76,
+      "labelled": 14,
+      "false": 8,
+      "false_and_elsewhere": 7,
+      "labelled_strict": 14,
+      "false_strict": 8
+     },
+     "quiet": {
+      "size": 7033,
+      "labelled": 10,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 7,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0479,
+     "ci95": [
+      0.0115,
+      0.2053
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0477,
+     "ci95": [
+      0.0122,
+      0.2118
+     ]
+    }
+   },
+   "command": {
+    "strata": {
+     "quiet": {
+      "size": 598,
+      "labelled": 8,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 6,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 17,
+      "labelled": 8,
+      "false": 2,
+      "false_and_elsewhere": 2,
+      "labelled_strict": 8,
+      "false_strict": 2
+     },
+     "changed": {
+      "size": 3744,
+      "labelled": 14,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 14,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.15
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.1454
+     ]
+    }
+   },
+   "version": {
+    "strata": {
+     "changed": {
+      "size": 355,
+      "labelled": 18,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 18,
+      "false_strict": 0
+     },
+     "quiet": {
+      "size": 41,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 9,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0,
+     "ci95": [
+      0.0007,
+      0.1237
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0,
+     "ci95": [
+      0.0006,
+      0.1223
+     ]
+    }
+   }
+  }
+ },
+ "pass_B": {
+  "claims": {
+   "command/false": {
+    "labels": {
+     "false": 21,
+     "not_claim": 22,
+     "true": 1
+    },
+    "verdict_confirmed": {
+     "k": 21,
+     "n": 44,
+     "share": 0.4773,
+     "wilson95": [
+      0.3375,
+      0.6206
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 21,
+     "n": 22,
+     "share": 0.9545,
+     "wilson95": [
+      0.782,
+      0.9919
+     ]
+    }
+   },
+   "command/nc": {
+    "labels": {
+     "true": 5,
+     "cannot_tell": 2,
+     "false": 3,
+     "not_claim": 12
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 8,
+     "n": 22,
+     "share": 0.3636,
+     "wilson95": [
+      0.1973,
+      0.5705
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 8,
+     "share": 0.375,
+     "wilson95": [
+      0.1368,
+      0.6943
+     ]
+    }
+   },
+   "command/true": {
+    "labels": {
+     "true": 44
+    },
+    "verdict_confirmed": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    }
+   },
+   "path/false": {
+    "labels": {
+     "false": 26,
+     "true": 15,
+     "not_claim": 39
+    },
+    "verdict_confirmed": {
+     "k": 26,
+     "n": 80,
+     "share": 0.325,
+     "wilson95": [
+      0.2324,
+      0.4336
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 26,
+     "n": 41,
+     "share": 0.6341,
+     "wilson95": [
+      0.4812,
+      0.7641
+     ]
+    }
+   },
+   "path/nc": {
+    "labels": {
+     "true": 4,
+     "not_claim": 33,
+     "false": 3
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 7,
+     "n": 40,
+     "share": 0.175,
+     "wilson95": [
+      0.0875,
+      0.3195
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 7,
+     "share": 0.4286,
+     "wilson95": [
+      0.1582,
+      0.7495
+     ]
+    }
+   },
+   "path/true": {
+    "labels": {
+     "true": 74,
+     "false": 5,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 74,
+     "n": 80,
+     "share": 0.925,
+     "wilson95": [
+      0.8459,
+      0.9652
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 74,
+     "n": 79,
+     "share": 0.9367,
+     "wilson95": [
+      0.8603,
+      0.9727
+     ]
+    }
+   },
+   "version/false": {
+    "labels": {
+     "false": 12,
+     "not_claim": 23,
+     "true": 9
+    },
+    "verdict_confirmed": {
+     "k": 12,
+     "n": 44,
+     "share": 0.2727,
+     "wilson95": [
+      0.1635,
+      0.4185
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 12,
+     "n": 21,
+     "share": 0.5714,
+     "wilson95": [
+      0.3655,
+      0.7553
+     ]
+    }
+   },
+   "version/nc": {
+    "labels": {
+     "cannot_tell": 6,
+     "false": 2,
+     "not_claim": 4,
+     "true": 10
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 12,
+     "n": 22,
+     "share": 0.5455,
+     "wilson95": [
+      0.3466,
+      0.7308
+     ]
+    },
+    "of_those_false": {
+     "k": 2,
+     "n": 12,
+     "share": 0.1667,
+     "wilson95": [
+      0.047,
+      0.448
+     ]
+    }
+   },
+   "version/true": {
+    "labels": {
+     "false": 1,
+     "true": 42,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 42,
+     "n": 44,
+     "share": 0.9545,
+     "wilson95": [
+      0.8487,
+      0.9874
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 42,
+     "n": 43,
+     "share": 0.9767,
+     "wilson95": [
+      0.8794,
+      0.9959
+     ]
+    }
+   }
+  },
+  "events": {
+   "command": {
+    "labels": {
+     "real": 38,
+     "not_real": 7
+    },
+    "real": {
+     "k": 38,
+     "n": 45,
+     "share": 0.8444,
+     "wilson95": [
+      0.7122,
+      0.9225
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "moved_note_still_right": 3,
+     "not_a_claim": 2,
+     "generated_or_local": 1
+    }
+   },
+   "path": {
+    "labels": {
+     "real": 67,
+     "not_real": 8
+    },
+    "real": {
+     "k": 67,
+     "n": 75,
+     "share": 0.8933,
+     "wilson95": [
+      0.8034,
+      0.945
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 5,
+     "not_a_claim": 3
+    }
+   },
+   "version": {
+    "labels": {
+     "real": 26,
+     "not_real": 4
+    },
+    "real": {
+     "k": 26,
+     "n": 30,
+     "share": 0.8667,
+     "wilson95": [
+      0.7032,
+      0.9469
+     ]
+    },
+    "why_not": {
+     "still_there": 2,
+     "not_a_claim": 2
+    }
+   }
+  },
+  "missed_staleness": {
+   "path": {
+    "strata": {
+     "changed": {
+      "size": 20293,
+      "labelled": 16,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 9,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 76,
+      "labelled": 14,
+      "false": 8,
+      "false_and_elsewhere": 7,
+      "labelled_strict": 14,
+      "false_strict": 8
+     },
+     "quiet": {
+      "size": 7033,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 7,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0479,
+     "ci95": [
+      0.0119,
+      0.2073
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0477,
+     "ci95": [
+      0.0126,
+      0.2131
+     ]
+    }
+   },
+   "command": {
+    "strata": {
+     "quiet": {
+      "size": 598,
+      "labelled": 8,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 6,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 17,
+      "labelled": 8,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 8,
+      "false_strict": 1
+     },
+     "changed": {
+      "size": 3744,
+      "labelled": 14,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 14,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0005,
+     "ci95": [
+      0.0014,
+      0.1534
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0005,
+     "ci95": [
+      0.0015,
+      0.1501
+     ]
+    }
+   },
+   "version": {
+    "strata": {
+     "changed": {
+      "size": 355,
+      "labelled": 19,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 19,
+      "false_strict": 0
+     },
+     "quiet": {
+      "size": 41,
+      "labelled": 10,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 10,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0,
+     "ci95": [
+      0.0007,
+      0.1145
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0,
+     "ci95": [
+      0.0006,
+      0.1155
+     ]
+    }
+   }
+  }
+ },
+ "resolved": {
+  "claims": {
+   "command/false": {
+    "labels": {
+     "false": 21,
+     "not_claim": 22,
+     "cannot_tell": 1
+    },
+    "verdict_confirmed": {
+     "k": 21,
+     "n": 44,
+     "share": 0.4773,
+     "wilson95": [
+      0.3375,
+      0.6206
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 21,
+     "n": 21,
+     "share": 1.0,
+     "wilson95": [
+      0.8454,
+      1.0
+     ]
+    }
+   },
+   "command/nc": {
+    "labels": {
+     "not_claim": 16,
+     "cannot_tell": 2,
+     "false": 3,
+     "true": 1
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 4,
+     "n": 22,
+     "share": 0.1818,
+     "wilson95": [
+      0.0731,
+      0.3852
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 4,
+     "share": 0.75,
+     "wilson95": [
+      0.3006,
+      0.9544
+     ]
+    }
+   },
+   "command/true": {
+    "labels": {
+     "true": 44
+    },
+    "verdict_confirmed": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    }
+   },
+   "path/false": {
+    "labels": {
+     "false": 27,
+     "true": 14,
+     "not_claim": 39
+    },
+    "verdict_confirmed": {
+     "k": 27,
+     "n": 80,
+     "share": 0.3375,
+     "wilson95": [
+      0.2435,
+      0.4464
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 27,
+     "n": 41,
+     "share": 0.6585,
+     "wilson95": [
+      0.5055,
+      0.7844
+     ]
+    }
+   },
+   "path/nc": {
+    "labels": {
+     "true": 4,
+     "not_claim": 32,
+     "false": 4
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 8,
+     "n": 40,
+     "share": 0.2,
+     "wilson95": [
+      0.105,
+      0.3476
+     ]
+    },
+    "of_those_false": {
+     "k": 4,
+     "n": 8,
+     "share": 0.5,
+     "wilson95": [
+      0.2152,
+      0.7848
+     ]
+    }
+   },
+   "path/true": {
+    "labels": {
+     "true": 73,
+     "false": 6,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 73,
+     "n": 80,
+     "share": 0.9125,
+     "wilson95": [
+      0.8302,
+      0.957
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 73,
+     "n": 79,
+     "share": 0.9241,
+     "wilson95": [
+      0.844,
+      0.9647
+     ]
+    }
+   },
+   "version/false": {
+    "labels": {
+     "false": 12,
+     "not_claim": 23,
+     "true": 9
+    },
+    "verdict_confirmed": {
+     "k": 12,
+     "n": 44,
+     "share": 0.2727,
+     "wilson95": [
+      0.1635,
+      0.4185
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 12,
+     "n": 21,
+     "share": 0.5714,
+     "wilson95": [
+      0.3655,
+      0.7553
+     ]
+    }
+   },
+   "version/nc": {
+    "labels": {
+     "not_claim": 6,
+     "cannot_tell": 7,
+     "true": 9
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 9,
+     "n": 22,
+     "share": 0.4091,
+     "wilson95": [
+      0.2326,
+      0.6127
+     ]
+    },
+    "of_those_false": {
+     "k": 0,
+     "n": 9,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.2991
+     ]
+    }
+   },
+   "version/true": {
+    "labels": {
+     "true": 43,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 43,
+     "n": 44,
+     "share": 0.9773,
+     "wilson95": [
+      0.8819,
+      0.996
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 43,
+     "n": 43,
+     "share": 1.0,
+     "wilson95": [
+      0.918,
+      1.0
+     ]
+    }
+   }
+  },
+  "events": {
+   "command": {
+    "labels": {
+     "real": 38,
+     "not_real": 7
+    },
+    "real": {
+     "k": 38,
+     "n": 45,
+     "share": 0.8444,
+     "wilson95": [
+      0.7122,
+      0.9225
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "moved_note_still_right": 3,
+     "not_a_claim": 2,
+     "generated_or_local": 1
+    }
+   },
+   "path": {
+    "labels": {
+     "real": 63,
+     "not_real": 12
+    },
+    "real": {
+     "k": 63,
+     "n": 75,
+     "share": 0.84,
+     "wilson95": [
+      0.7408,
+      0.906
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 5,
+     "other": 2,
+     "not_a_claim": 5
+    }
+   },
+   "version": {
+    "labels": {
+     "real": 26,
+     "cannot_tell": 1,
+     "not_real": 3
+    },
+    "real": {
+     "k": 26,
+     "n": 30,
+     "share": 0.8667,
+     "wilson95": [
+      0.7032,
+      0.9469
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2
+    }
+   }
+  },
+  "missed_staleness": {
+   "path": {
+    "strata": {
+     "changed": {
+      "size": 20293,
+      "labelled": 16,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 9,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 76,
+      "labelled": 14,
+      "false": 8,
+      "false_and_elsewhere": 7,
+      "labelled_strict": 14,
+      "false_strict": 8
+     },
+     "quiet": {
+      "size": 7033,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 7,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0479,
+     "ci95": [
+      0.0119,
+      0.2073
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0477,
+     "ci95": [
+      0.0126,
+      0.2131
+     ]
+    }
+   },
+   "command": {
+    "strata": {
+     "quiet": {
+      "size": 598,
+      "labelled": 8,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 6,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 17,
+      "labelled": 8,
+      "false": 2,
+      "false_and_elsewhere": 2,
+      "labelled_strict": 8,
+      "false_strict": 2
+     },
+     "changed": {
+      "size": 3744,
+      "labelled": 14,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 14,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.15
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.1454
+     ]
+    }
+   },
+   "version": {
+    "strata": {
+     "changed": {
+      "size": 355,
+      "labelled": 18,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 18,
+      "false_strict": 0
+     },
+     "quiet": {
+      "size": 41,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 9,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0,
+     "ci95": [
+      0.0007,
+      0.1245
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0,
+     "ci95": [
+      0.0006,
+      0.1223
+     ]
+    }
+   }
+  }
+ },
+ "audited": {
+  "claims": {
+   "command/false": {
+    "labels": {
+     "false": 21,
+     "not_claim": 22,
+     "cannot_tell": 1
+    },
+    "verdict_confirmed": {
+     "k": 21,
+     "n": 44,
+     "share": 0.4773,
+     "wilson95": [
+      0.3375,
+      0.6206
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 21,
+     "n": 21,
+     "share": 1.0,
+     "wilson95": [
+      0.8454,
+      1.0
+     ]
+    }
+   },
+   "command/nc": {
+    "labels": {
+     "not_claim": 16,
+     "cannot_tell": 2,
+     "false": 3,
+     "true": 1
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 4,
+     "n": 22,
+     "share": 0.1818,
+     "wilson95": [
+      0.0731,
+      0.3852
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 4,
+     "share": 0.75,
+     "wilson95": [
+      0.3006,
+      0.9544
+     ]
+    }
+   },
+   "command/true": {
+    "labels": {
+     "true": 44
+    },
+    "verdict_confirmed": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    }
+   },
+   "path/false": {
+    "labels": {
+     "false": 27,
+     "true": 14,
+     "not_claim": 39
+    },
+    "verdict_confirmed": {
+     "k": 27,
+     "n": 80,
+     "share": 0.3375,
+     "wilson95": [
+      0.2435,
+      0.4464
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 27,
+     "n": 41,
+     "share": 0.6585,
+     "wilson95": [
+      0.5055,
+      0.7844
+     ]
+    }
+   },
+   "path/nc": {
+    "labels": {
+     "true": 4,
+     "not_claim": 32,
+     "false": 4
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 8,
+     "n": 40,
+     "share": 0.2,
+     "wilson95": [
+      0.105,
+      0.3476
+     ]
+    },
+    "of_those_false": {
+     "k": 4,
+     "n": 8,
+     "share": 0.5,
+     "wilson95": [
+      0.2152,
+      0.7848
+     ]
+    }
+   },
+   "path/true": {
+    "labels": {
+     "true": 73,
+     "false": 6,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 73,
+     "n": 80,
+     "share": 0.9125,
+     "wilson95": [
+      0.8302,
+      0.957
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 73,
+     "n": 79,
+     "share": 0.9241,
+     "wilson95": [
+      0.844,
+      0.9647
+     ]
+    }
+   },
+   "version/false": {
+    "labels": {
+     "false": 12,
+     "not_claim": 23,
+     "true": 9
+    },
+    "verdict_confirmed": {
+     "k": 12,
+     "n": 44,
+     "share": 0.2727,
+     "wilson95": [
+      0.1635,
+      0.4185
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 12,
+     "n": 21,
+     "share": 0.5714,
+     "wilson95": [
+      0.3655,
+      0.7553
+     ]
+    }
+   },
+   "version/nc": {
+    "labels": {
+     "not_claim": 6,
+     "cannot_tell": 7,
+     "true": 9
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 9,
+     "n": 22,
+     "share": 0.4091,
+     "wilson95": [
+      0.2326,
+      0.6127
+     ]
+    },
+    "of_those_false": {
+     "k": 0,
+     "n": 9,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.2991
+     ]
+    }
+   },
+   "version/true": {
+    "labels": {
+     "true": 43,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 43,
+     "n": 44,
+     "share": 0.9773,
+     "wilson95": [
+      0.8819,
+      0.996
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 43,
+     "n": 43,
+     "share": 1.0,
+     "wilson95": [
+      0.918,
+      1.0
+     ]
+    }
+   }
+  },
+  "events": {
+   "command": {
+    "labels": {
+     "real": 38,
+     "not_real": 7
+    },
+    "real": {
+     "k": 38,
+     "n": 45,
+     "share": 0.8444,
+     "wilson95": [
+      0.7122,
+      0.9225
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "moved_note_still_right": 3,
+     "not_a_claim": 2,
+     "generated_or_local": 1
+    }
+   },
+   "path": {
+    "labels": {
+     "real": 60,
+     "not_real": 15
+    },
+    "real": {
+     "k": 60,
+     "n": 75,
+     "share": 0.8,
+     "wilson95": [
+      0.6959,
+      0.8749
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 5,
+     "other": 3,
+     "generated_or_local": 1,
+     "not_a_claim": 6
+    }
+   },
+   "version": {
+    "labels": {
+     "real": 26,
+     "cannot_tell": 1,
+     "not_real": 3
+    },
+    "real": {
+     "k": 26,
+     "n": 30,
+     "share": 0.8667,
+     "wilson95": [
+      0.7032,
+      0.9469
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2
+    }
+   }
+  },
+  "missed_staleness": {
+   "path": {
+    "strata": {
+     "changed": {
+      "size": 20293,
+      "labelled": 16,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 9,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 76,
+      "labelled": 14,
+      "false": 8,
+      "false_and_elsewhere": 7,
+      "labelled_strict": 14,
+      "false_strict": 8
+     },
+     "quiet": {
+      "size": 7033,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 7,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0479,
+     "ci95": [
+      0.0119,
+      0.2073
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0477,
+     "ci95": [
+      0.0126,
+      0.2131
+     ]
+    }
+   },
+   "command": {
+    "strata": {
+     "quiet": {
+      "size": 598,
+      "labelled": 8,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 6,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 17,
+      "labelled": 8,
+      "false": 2,
+      "false_and_elsewhere": 2,
+      "labelled_strict": 8,
+      "false_strict": 2
+     },
+     "changed": {
+      "size": 3744,
+      "labelled": 14,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 14,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.15
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.001,
+     "ci95": [
+      0.0018,
+      0.1454
+     ]
+    }
+   },
+   "version": {
+    "strata": {
+     "changed": {
+      "size": 355,
+      "labelled": 18,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 18,
+      "false_strict": 0
+     },
+     "quiet": {
+      "size": 41,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 9,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0,
+     "ci95": [
+      0.0007,
+      0.1245
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0,
+     "ci95": [
+      0.0006,
+      0.1223
+     ]
+    }
+   }
+  }
+ },
+ "agreement": {
+  "claims_label_4_categories": {
+   "n": 420,
+   "agreement": 0.8881,
+   "kappa": 0.8288,
+   "ci95": [
+    0.783,
+    0.8725
+   ]
+  },
+  "claims_is_claim": {
+   "n": 420,
+   "agreement": 0.95,
+   "kappa": 0.8874,
+   "ci95": [
+    0.8371,
+    0.9314
+   ]
+  },
+  "still_label_4_categories": {
+   "n": 125,
+   "agreement": 0.952,
+   "kappa": 0.8893,
+   "ci95": [
+    0.7988,
+    0.9652
+   ]
+  },
+  "events_3_categories": {
+   "n": 150,
+   "agreement": 0.9133,
+   "kappa": 0.5713,
+   "ci95": [
+    0.3446,
+    0.7546
+   ]
+  },
+  "claims_label_path": {
+   "n": 200,
+   "agreement": 0.89,
+   "kappa": 0.8296,
+   "ci95": [
+    0.7602,
+    0.8919
+   ]
+  },
+  "claims_label_command": {
+   "n": 110,
+   "agreement": 0.9364,
+   "kappa": 0.9028,
+   "ci95": [
+    0.8259,
+    0.9711
+   ]
+  },
+  "claims_label_version": {
+   "n": 110,
+   "agreement": 0.8364,
+   "kappa": 0.747,
+   "ci95": [
+    0.6341,
+    0.8448
+   ]
+  }
+ },
+ "disagreements": {
+  "claims": [
+   "C001",
+   "C009",
+   "C019",
+   "C027",
+   "C037",
+   "C041",
+   "C057",
+   "C061",
+   "C081",
+   "C092",
+   "C101",
+   "C113",
+   "C119",
+   "C139",
+   "C145",
+   "C155",
+   "C160",
+   "C161",
+   "C181",
+   "C182",
+   "C183",
+   "C188",
+   "C193",
+   "C196",
+   "C207",
+   "C212",
+   "C214",
+   "C215",
+   "C225",
+   "C229",
+   "C264",
+   "C267",
+   "C285",
+   "C293",
+   "C294",
+   "C325",
+   "C332",
+   "C338",
+   "C340",
+   "C341",
+   "C343",
+   "C345",
+   "C361",
+   "C377",
+   "C378",
+   "C390",
+   "C394"
+  ],
+  "still": [
+   "S030",
+   "S035",
+   "S042",
+   "S046",
+   "S047",
+   "S113"
+  ],
+  "events": [
+   "E006",
+   "E011",
+   "E021",
+   "E025",
+   "E051",
+   "E069",
+   "E070",
+   "E072",
+   "E075",
+   "E091",
+   "E113",
+   "E131",
+   "E132"
+  ]
+ },
+ "both_agree_only": {
+  "claims": {
+   "command/false": {
+    "labels": {
+     "false": 19,
+     "not_claim": 22
+    },
+    "verdict_confirmed": {
+     "k": 19,
+     "n": 41,
+     "share": 0.4634,
+     "wilson95": [
+      0.3206,
+      0.6125
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 19,
+     "n": 19,
+     "share": 1.0,
+     "wilson95": [
+      0.8318,
+      1.0
+     ]
+    }
+   },
+   "command/nc": {
+    "labels": {
+     "cannot_tell": 2,
+     "false": 3,
+     "not_claim": 12,
+     "true": 1
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 4,
+     "n": 18,
+     "share": 0.2222,
+     "wilson95": [
+      0.09,
+      0.4521
+     ]
+    },
+    "of_those_false": {
+     "k": 3,
+     "n": 4,
+     "share": 0.75,
+     "wilson95": [
+      0.3006,
+      0.9544
+     ]
+    }
+   },
+   "command/true": {
+    "labels": {
+     "true": 44
+    },
+    "verdict_confirmed": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 44,
+     "n": 44,
+     "share": 1.0,
+     "wilson95": [
+      0.9197,
+      1.0
+     ]
+    }
+   },
+   "path/false": {
+    "labels": {
+     "false": 26,
+     "true": 6,
+     "not_claim": 36
+    },
+    "verdict_confirmed": {
+     "k": 26,
+     "n": 68,
+     "share": 0.3824,
+     "wilson95": [
+      0.2761,
+      0.5012
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 26,
+     "n": 32,
+     "share": 0.8125,
+     "wilson95": [
+      0.6469,
+      0.9111
+     ]
+    }
+   },
+   "path/nc": {
+    "labels": {
+     "true": 1,
+     "not_claim": 32,
+     "false": 2
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 3,
+     "n": 35,
+     "share": 0.0857,
+     "wilson95": [
+      0.0296,
+      0.2238
+     ]
+    },
+    "of_those_false": {
+     "k": 2,
+     "n": 3,
+     "share": 0.6667,
+     "wilson95": [
+      0.2077,
+      0.9385
+     ]
+    }
+   },
+   "path/true": {
+    "labels": {
+     "true": 69,
+     "false": 5,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 69,
+     "n": 75,
+     "share": 0.92,
+     "wilson95": [
+      0.8363,
+      0.9628
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 69,
+     "n": 74,
+     "share": 0.9324,
+     "wilson95": [
+      0.8514,
+      0.9708
+     ]
+    }
+   },
+   "version/false": {
+    "labels": {
+     "false": 12,
+     "not_claim": 22,
+     "true": 6
+    },
+    "verdict_confirmed": {
+     "k": 12,
+     "n": 40,
+     "share": 0.3,
+     "wilson95": [
+      0.1807,
+      0.4543
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 12,
+     "n": 18,
+     "share": 0.6667,
+     "wilson95": [
+      0.4375,
+      0.8372
+     ]
+    }
+   },
+   "version/nc": {
+    "labels": {
+     "not_claim": 3,
+     "true": 6,
+     "cannot_tell": 4
+    },
+    "in_fact_a_checkable_claim": {
+     "k": 6,
+     "n": 13,
+     "share": 0.4615,
+     "wilson95": [
+      0.2321,
+      0.7086
+     ]
+    },
+    "of_those_false": {
+     "k": 0,
+     "n": 6,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    }
+   },
+   "version/true": {
+    "labels": {
+     "true": 38,
+     "not_claim": 1
+    },
+    "verdict_confirmed": {
+     "k": 38,
+     "n": 39,
+     "share": 0.9744,
+     "wilson95": [
+      0.8682,
+      0.9955
+     ]
+    },
+    "verdict_confirmed_among_real_claims": {
+     "k": 38,
+     "n": 38,
+     "share": 1.0,
+     "wilson95": [
+      0.9082,
+      1.0
+     ]
+    }
+   }
+  },
+  "events": {
+   "command": {
+    "labels": {
+     "real": 38,
+     "not_real": 4
+    },
+    "real": {
+     "k": 38,
+     "n": 42,
+     "share": 0.9048,
+     "wilson95": [
+      0.7793,
+      0.9623
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2,
+     "generated_or_local": 1
+    }
+   },
+   "path": {
+    "labels": {
+     "real": 63,
+     "not_real": 3
+    },
+    "real": {
+     "k": 63,
+     "n": 66,
+     "share": 0.9545,
+     "wilson95": [
+      0.8747,
+      0.9844
+     ]
+    },
+    "why_not": {
+     "not_a_claim": 3
+    }
+   },
+   "version": {
+    "labels": {
+     "real": 26,
+     "not_real": 3
+    },
+    "real": {
+     "k": 26,
+     "n": 29,
+     "share": 0.8966,
+     "wilson95": [
+      0.7361,
+      0.9642
+     ]
+    },
+    "why_not": {
+     "still_there": 1,
+     "not_a_claim": 2
+    }
+   }
+  },
+  "missed_staleness": {
+   "path": {
+    "strata": {
+     "changed": {
+      "size": 20293,
+      "labelled": 16,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 9,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 76,
+      "labelled": 14,
+      "false": 8,
+      "false_and_elsewhere": 7,
+      "labelled_strict": 14,
+      "false_strict": 8
+     },
+     "quiet": {
+      "size": 7033,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 7,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0479,
+     "ci95": [
+      0.0119,
+      0.2073
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0477,
+     "ci95": [
+      0.0126,
+      0.2131
+     ]
+    }
+   },
+   "command": {
+    "strata": {
+     "quiet": {
+      "size": 598,
+      "labelled": 8,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 6,
+      "false_strict": 0
+     },
+     "elsewhere": {
+      "size": 17,
+      "labelled": 7,
+      "false": 1,
+      "false_and_elsewhere": 1,
+      "labelled_strict": 7,
+      "false_strict": 1
+     },
+     "changed": {
+      "size": 3744,
+      "labelled": 14,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 14,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0006,
+     "ci95": [
+      0.0014,
+      0.1536
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0006,
+     "ci95": [
+      0.0016,
+      0.1491
+     ]
+    }
+   },
+   "version": {
+    "strata": {
+     "changed": {
+      "size": 355,
+      "labelled": 18,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 18,
+      "false_strict": 0
+     },
+     "quiet": {
+      "size": 41,
+      "labelled": 9,
+      "false": 0,
+      "false_and_elsewhere": 0,
+      "labelled_strict": 9,
+      "false_strict": 0
+     }
+    },
+    "missed": {
+     "share": 0.0,
+     "ci95": [
+      0.0007,
+      0.1228
+     ]
+    },
+    "of_which_exists_elsewhere": {
+     "share": 0.0,
+     "ci95": [
+      0.0006,
+      0.1231
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "flat share/crude": {
+  "new_sets": 9000,
+  "mean": -0.022722222222222227,
+  "se": 0.01901457507637512,
+  "recorded_truth_mean": 0.9766666666666668,
+  "recorded_pipeline_mean": 0.9766666666666668
+ },
+ "flat share/adjusted_for_claim_age": {
+  "new_sets": 9000,
+  "mean": -0.02371999999999999,
+  "se": 0.01983711344431991,
+  "recorded_truth_mean": 1.0283333333333333,
+  "recorded_pipeline_mean": 1.0283333333333333
+ },
+ "flat share/adjusted_for_claim_age, inside repositories": {
+  "new_sets": 9000,
+  "mean": -0.03877000000000001,
+  "se": 0.025853926299583024,
+  "recorded_truth_mean": 0.7072222222222222,
+  "recorded_pipeline_mean": 0.7072222222222222
+ },
+ "nothing/crude": {
+  "new_sets": 9000,
+  "mean": -0.026965555555555555,
+  "se": 0.020998587693687554,
+  "recorded_truth_mean": 0.676111111111111,
+  "recorded_pipeline_mean": 0.676111111111111
+ },
+ "nothing/adjusted_for_claim_age": {
+  "new_sets": 9000,
+  "mean": -0.023883333333333333,
+  "se": 0.021863266842584172,
+  "recorded_truth_mean": 0.8616666666666668,
+  "recorded_pipeline_mean": 0.8616666666666668
+ },
+ "nothing/adjusted_for_claim_age, inside repositories": {
+  "new_sets": 9000,
+  "mean": -0.027447777777777783,
+  "se": 0.02896440371879237,
+  "recorded_truth_mean": 0.5716666666666668,
+  "recorded_pipeline_mean": 0.5716666666666668
+ }
+}

@@ -1,0 +1,98 @@
+item,grammar,event,why_not,confidence,note
+E001,1.1,real,,high,
+E002,1.1,not_real,moved_note_still_right,high,Same commit rewrote the line to say do not add a CLAUDE.md; the note no longer claims the file exists.
+E003,1.1,real,,high,
+E004,1.1,real,,high,
+E005,1.1,real,,high,
+E006,1.1,real,,high,
+E007,1.1,real,,high,
+E008,1.1,real,,high,
+E009,1.1,real,,low,Tree entry for a planning folder; removed from the repository and not git-ignored as a whole.
+E010,1.1,real,,high,
+E011,1.1,real,,high,
+E012,1.1,real,,high,
+E013,1.1,real,,low,Path is given without the src/ prefix (package path); the file was renamed away.
+E014,1.1,real,,low,Bare file name under a list of GitHub Actions workflows; the workflow was deleted.
+E015,1.1,real,,high,
+E016,1.1,real,,high,
+E017,1.1,real,,high,
+E018,1.1,real,,low,Folder vanished because its last files were removed; the note both lists it in the structure tree and names it as a save destination.
+E019,1.1,real,,high,
+E020,1.1,real,,high,
+E021,1.1,real,,high,
+E022,1.1,real,,high,
+E023,1.1,real,,high,
+E024,1.1,real,,high,"Tree diagram entry source/lone/hash.c (not lisp/hash.c, which remains)."
+E025,1.1,real,,high,
+E026,1.1,real,,high,
+E027,1.1,real,,high,
+E028,1.1,real,,high,
+E029,1.1,real,,high,
+E030,1.1,real,,high,
+E031,1.1,real,,high,
+E032,1.1,real,,high,
+E033,1.1,real,,high,
+E034,1.1,real,,high,
+E035,1.1,real,,high,
+E036,1.1,real,,high,
+E037,1.1,real,,high,
+E038,1.1,real,,high,
+E039,1.1,real,,high,
+E040,1.1,real,,high,
+E041,1.1,real,,high,
+E042,1.1,not_real,not_a_claim,low,"rd_skl.ipynb is given with e.g. as an example of the naming convention (2.1 case 1), although a file of that name did exist and was renamed."
+E043,1.1,real,,high,
+E044,1.1,real,,high,
+E045,1.1,real,,high,
+E046,1.1,real,,high,
+E047,1.1,real,,low,File moved to configs/__generated__/ and is now git-ignored; the note still names the old path as the one updated.
+E048,1.1,real,,high,
+E049,1.1,real,,high,
+E050,1.1,real,,high,
+E051,1.1,real,,high,
+E052,1.1,real,,low,"Line lists files the command creates, but the structure tree in the note also shows it under memory-bank/; moved to memory-bank/current/."
+E053,1.1,not_real,not_a_claim,high,"The note forbids adding files under .changeset/ and calls any such directory stale; it asserts the directory should not be there, so deleting it leaves the note right."
+E054,1.1,real,,low,As for wiki/concepts: folder vanished with its last file; the structure tree lists it.
+E055,1.1,real,,high,
+E056,1.1,real,,high,
+E057,1.1,real,,high,
+E058,1.1,real,,high,
+E059,1.1,real,,high,
+E060,1.1,real,,high,
+E061,1.1,not_real,moved_note_still_right,high,Same commit rewrote the text: guidance lives in AGENTS.md; CLAUDE.md is only mentioned as a thing that would duplicate it.
+E062,1.1,real,,high,
+E063,1.1,real,,high,
+E064,1.1,real,,high,
+E065,1.1,real,,high,
+E066,1.1,real,,high,
+E067,1.1,real,,high,
+E068,1.1,real,,high,
+E069,1.1,real,,low,File name inside a manual zip command; the file was removed and is now served by a route.
+E070,1.1,real,,high,
+E071,1.1,real,,high,
+E072,1.1,real,,high,
+E073,1.1,real,,low,As for activeContext.md: moved to memory-bank/current/ while the note keeps the old path.
+E074,1.1,real,,high,
+E075,1.1,real,,high,
+E076,1.1,not_real,not_a_claim,low,"did_pymc.ipynb is given with e.g. as an example of the naming convention (2.1 case 1), although a file of that name did exist and was renamed."
+E077,1.1,not_real,not_about_this_repository,low,The note says the engine (dm/ etc.) is not in this repository; shader_map.tsv belongs to the upstream engine built into engine/. The deleted copies under dm/games were leftover vendored files.
+E078,1.1,real,,low,Folder vanished with its last file; the note also describes it as the place where new session packets are written.
+E079,1.1,real,,high,
+E080,1.1,real,,high,
+E081,1.1,real,,high,
+E082,1.1,real,,high,
+E083,1.1,real,,high,
+E084,1.1,real,,high,
+E085,1.1,real,,high,
+E086,1.1,real,,high,
+E087,1.1,real,,high,Renamed to QueryBrowser.tsx; the note keeps the old name.
+E088,1.1,real,,high,
+E089,1.1,real,,high,
+E090,1.1,real,,high,
+E091,1.1,real,,high,
+E092,1.1,real,,high,
+E093,1.1,real,,high,
+E094,1.1,real,,high,
+E095,1.1,real,,high,
+E096,1.1,real,,high,
+E097,1.1,real,,high,

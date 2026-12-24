@@ -1,0 +1,258 @@
+{
+ "N1 claims that cannot break": {
+  "claims": 188,
+  "repositories": 92,
+  "went_stale": 0,
+  "cases": [],
+  "expected": "0",
+  "as_expected": true,
+  "share": 0.0
+ },
+ "N2 shuffled dates, path": {
+  "shuffles": 5000,
+  "mean_slope": -0.011,
+  "middle_95": [
+   -5.28,
+   5.23
+  ],
+  "real_slope": -11.79,
+  "real_slope_outside": true,
+  "permutation_p": 0.0002,
+  "standard_error_of_the_mean": 0.038,
+  "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+  "as_expected": true
+ },
+ "N2 shuffled dates, command": {
+  "shuffles": 5000,
+  "mean_slope": -0.002,
+  "middle_95": [
+   -13.17,
+   13.09
+  ],
+  "real_slope": -26.28,
+  "real_slope_outside": true,
+  "permutation_p": 0.0002,
+  "standard_error_of_the_mean": 0.096,
+  "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+  "as_expected": true
+ },
+ "N2 shuffled dates, version": {
+  "shuffles": 5000,
+  "mean_slope": -0.019,
+  "middle_95": [
+   -7.91,
+   7.49
+  ],
+  "real_slope": -5.24,
+  "real_slope_outside": false,
+  "permutation_p": 0.2038,
+  "standard_error_of_the_mean": 0.057,
+  "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+  "as_expected": true
+ },
+ "N3 repositories split by a coin": {
+  "splits": 20000,
+  "units": 492,
+  "events": 527,
+  "geometric_mean_hazard_ratio": 0.999,
+  "share_with_p_below_0.05": 0.0602,
+  "factor_on_standard_errors_for_5_percent": 1.049,
+  "expected": "mean 0.95 to 1.05; share at most 0.10",
+  "as_expected": true
+ },
+ "N4 claims split by a coin per folder": {
+  "splits": 20000,
+  "units": 11756,
+  "events": 527,
+  "geometric_mean_hazard_ratio": 1.0019,
+  "share_with_p_below_0.05": 0.0553,
+  "factor_on_standard_errors_for_5_percent": 1.024,
+  "expected": "mean 0.95 to 1.05; share at most 0.10",
+  "as_expected": true
+ },
+ "N5 the coin splits for the bootstrap": {
+  "splits": 20000,
+  "expected": "share at most 0.10 for each (path claims)",
+  "rate of going stale, all follow-up, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0533,
+   "factor_on_intervals_for_5_percent": 1.013
+  },
+  "recall of the 30-day time-to-live, by use, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0764,
+   "factor_on_intervals_for_5_percent": 1.145
+  },
+  "H4 difference, by use, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0902,
+   "factor_on_intervals_for_5_percent": 1.087
+  },
+  "rate of going stale, all follow-up, command": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0702,
+   "factor_on_intervals_for_5_percent": 1.07
+  },
+  "recall of the 30-day time-to-live, by use, command": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0741,
+   "factor_on_intervals_for_5_percent": 1.088
+  },
+  "H4 difference, by use, command": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0748,
+   "factor_on_intervals_for_5_percent": 1.084
+  },
+  "rate of going stale, all follow-up, version": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0492,
+   "factor_on_intervals_for_5_percent": 0.996
+  },
+  "recall of the 30-day time-to-live, by use, version": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0611,
+   "factor_on_intervals_for_5_percent": 1.048
+  },
+  "H4 difference, by use, version": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0728,
+   "factor_on_intervals_for_5_percent": 1.075
+  },
+  "as_expected": true
+ },
+ "P1 the published table": {
+  "published_claims": 7498,
+  "found": 0.9797,
+  "same_outcome": 0.995,
+  "missing_minus_published_points": -0.06,
+  "expected": "found at least 0.95, same outcome at least 0.98, difference at most 0.6 points",
+  "as_expected": true
+ },
+ "P2 two ends of the scale": {
+  "tables": 48,
+  "wrong": [],
+  "expected": "recall 1 at 1 check per use; recall 0 at 0 checks",
+  "as_expected": true
+ },
+ "calibrated": {
+  "factor_on_hazard_ratios": 1.049,
+  "factor_on_the_interval_of_H4_by_use": {
+   "path": 1.087,
+   "command": 1.084
+  },
+  "results": {
+   "H2d hazard, comparison documents against instruction files (path)": {
+    "hr": 1.1482,
+    "ci": [
+     0.743,
+     1.7743
+    ],
+    "p": 0.533689,
+    "uncorrected_ci": [
+     0.7583,
+     1.7386
+    ],
+    "uncorrected_p": 0.513748
+   },
+   "H3a repair, command against path": {
+    "hr": 1.2081,
+    "ci": [
+     0.7448,
+     1.9597
+    ],
+    "p": 0.443673,
+    "uncorrected_ci": [
+     0.7618,
+     1.9159
+    ],
+    "uncorrected_p": 0.421628
+   },
+   "H3b repair, version against path": {
+    "hr": 0.5942,
+    "ci": [
+     0.3794,
+     0.9307
+    ],
+    "p": 0.022981,
+    "uncorrected_ci": [
+     0.3874,
+     0.9114
+    ],
+    "uncorrected_p": 0.017068
+   },
+   "H2b hazard, command against path": {
+    "hr": 0.8067,
+    "ci": [
+     0.4741,
+     1.3725
+    ],
+    "p": 0.42824,
+    "uncorrected_ci": [
+     0.486,
+     1.3388
+    ],
+    "uncorrected_p": 0.405861
+   },
+   "H4 structural trigger costs at most the margin more than a 7-day time-to-live (path)": {
+    "by_use": {
+     "est": 0.00433,
+     "ci": [
+      -0.00826,
+      0.03
+     ],
+     "uncorrected_ci": [
+      -0.00725,
+      0.02795
+     ],
+     "p_against_the_margin": 0.16324
+    },
+    "by_repository": {
+     "est": -0.09217,
+     "ci": [
+      -0.10601,
+      -0.07876
+     ],
+     "uncorrected_ci": [
+      -0.10601,
+      -0.07876
+     ],
+     "p_against_the_margin": 0.0
+    }
+   },
+   "H4 difference in checks per use, structural trigger minus 7-day time-to-live (command)": {
+    "by_use": {
+     "est": 0.03771,
+     "ci": [
+      0.01793,
+      0.06463
+     ],
+     "uncorrected_ci": [
+      0.01946,
+      0.06254
+     ],
+     "p_against_the_margin": 0.08879
+    },
+    "by_repository": {
+     "est": -0.01919,
+     "ci": [
+      -0.03762,
+      -0.00066
+     ],
+     "uncorrected_ci": [
+      -0.03762,
+      -0.00066
+     ],
+     "p_against_the_margin": 4e-05
+    }
+   }
+  },
+  "p_values": {
+   "H2d hazard, comparison documents against instruction files (path)": 0.5336887579116546,
+   "H3a repair, command against path": 0.4436728464462031,
+   "H3b repair, version against path": 0.022980712193926996,
+   "H2b hazard, command against path": 0.42823988428944904,
+   "H4 structural trigger costs at most the margin more than a 7-day time-to-live (path)": 0.16324,
+   "H4 difference in checks per use, structural trigger minus 7-day time-to-live (command)": 0.17758
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "files": 40,
+ "extracted_by": "grammar 1.0",
+ "kinds": {
+  "path": {
+   "extracted": 390,
+   "of_these_not_claims_about_the_repository": 39,
+   "found": 351,
+   "missed": 68,
+   "recall_1_0": [
+    83.8,
+    79.9,
+    87.0
+   ],
+   "missed_now_read_by_1_1": 29,
+   "recall_1_1_same_files_optimistic": 90.7,
+   "missed_forms": {
+    "mdc_link": 20,
+    "bare_word": 15,
+    "bare_name_in_plain_text": 8,
+    "front_matter_glob": 6,
+    "comment_in_code": 5,
+    "plain_text": 5,
+    "command_argument": 3,
+    "unlisted_extension": 2,
+    "glob_in_tree": 2,
+    "unlisted_name": 1,
+    "import_of_other_file": 1
+   }
+  },
+  "command": {
+   "extracted": 70,
+   "of_these_not_claims_about_the_repository": 0,
+   "found": 70,
+   "missed": 17,
+   "recall_1_0": [
+    80.5,
+    70.9,
+    87.4
+   ],
+   "missed_now_read_by_1_1": 1,
+   "recall_1_1_same_files_optimistic": 81.6,
+   "missed_forms": {
+    "unlisted_task_runner": 7,
+    "abbreviated": 2,
+    "editor_task": 2,
+    "cmake_target": 2,
+    "script_without_path": 1,
+    "npm_start": 1,
+    "package_entry_point": 1,
+    "maven_module": 1
+   }
+  },
+  "version": {
+   "extracted": 13,
+   "of_these_not_claims_about_the_repository": 2,
+   "found": 11,
+   "missed": 12,
+   "recall_1_0": [
+    47.8,
+    29.2,
+    67.0
+   ],
+   "missed_now_read_by_1_1": 5,
+   "recall_1_1_same_files_optimistic": 69.6,
+   "missed_forms": {
+    "unlisted_name": 5,
+    "line_skipped": 2,
+    "list_of_versions": 2,
+    "requirement_specifier": 2,
+    "separator": 1
+   }
+  }
+ }
+}

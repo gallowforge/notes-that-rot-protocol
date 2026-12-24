@@ -1,0 +1,151 @@
+item,grammar,event,why_not,confidence,note
+E001,1.1,real,,high,Root package.json no longer has a lint script.
+E002,1.1,real,,high,The Makefile has no test-es256k target and no pattern rule that matches.
+E003,1.1,real,,high,The file moved to llm-utils/depr/; the note still names the old path.
+E004,1.1,real,,high,packages/LibTests/package.json no longer has build-all.
+E005,1.1,real,,high,The document was deleted and nothing ignores or regenerates it.
+E006,1.1,not_real,moved_note_still_right,high,The same commit rewrote the sentence to say class-aliases.php is gone.
+E007,1.1,real,,high,packages/admin/ was flattened; the note still gives the old path.
+E008,1.1,real,,high,No tinymce in package.json or anywhere in the tree.
+E009,1.1,real,,high,The variants/ folders were deleted.
+E010,1.1,real,,high,"go.mod now says go 1.26.6, not the 1.26.0 the note says it pins."
+E011,1.1,not_real,still_there,low,"package.json's dependency lists are empty at this commit, but the frontend source is still the Vue app."
+E012,1.1,real,,high,vitest is now ^4.0.7.
+E013,1.1,real,,high,Root package.json no longer has a build script.
+E014,1.1,real,,high,The file moved to src/renderer/views/Dialog.tsx.
+E015,1.1,real,,high,composer.json replaced the infection script with test:mutation.
+E016,1.1,real,,high,Sources moved from source/nord/n2x/ to source/claudia/n2x/.
+E017,1.1,real,,low,The generated client files were removed from the repository and .gitignore does not list them.
+E018,1.1,real,,high,Moved to src/layouts/MainLayout/MainLayout.vue; the note keeps the old path.
+E019,1.1,real,,high,Root package.json no longer has assets:out (it has build:assets).
+E020,1.1,real,,high,go/fory/type.go is gone.
+E021,1.1,real,,high,The system-prompt/tools/ folder was deleted.
+E022,1.1,real,,high,The justfile was deleted.
+E023,1.1,real,,high,composer.json has no lint script any more.
+E024,1.1,real,,high,"The package moved to packages/v2/eslint-config, outside the folder the note describes."
+E025,1.1,real,,high,providers.json was deleted.
+E026,1.1,real,,high,packageManager is now yarn@4.17.0.
+E027,1.1,real,,high,The justfile was deleted.
+E028,1.1,real,,low,".eslintrc.js is gone (only eslint.config.mjs), although one line offers eslint.config.js as the alternative."
+E029,1.1,not_real,not_a_claim,low,"Given only as an example ('e.g.') of how feature folders are grouped; codebook example case, although the folder did move."
+E030,1.1,real,,high,SECURITY.md was removed (policy now inherited from the organisation); the note still points to the file.
+E031,1.1,real,,high,pcsd/cfgsync.rb was deleted.
+E032,1.1,real,,high,fastlane/Config.rb was deleted.
+E033,1.1,real,,high,The justfile no longer has test-a11y.
+E034,1.1,real,,high,components/PreviewPanel.tsx was deleted.
+E035,1.1,real,,high,"go.mod now requires go 1.25.0, above the stated minimum."
+E036,1.1,real,,high,Moved to helpers/playwrightHelpers_universal/; the note keeps the old path.
+E037,1.1,real,,high,composer.json now requires livewire ^4.0.
+E038,1.1,real,,high,The axon-server-connector module was removed.
+E039,1.1,real,,high,No demo:react script remains (there is demo:next:react).
+E040,1.1,real,,high,The tambo-prop-stream-provider folder was deleted.
+E041,1.1,real,,high,The file was deleted and another line of the note still refers to it.
+E042,1.1,real,,high,SwipeRow.kt was deleted.
+E043,1.1,real,,high,crates/mcp-server was removed.
+E044,1.1,real,,high,Root package.json no longer has a webserver script.
+E045,1.1,real,,high,manifest.json now requires aiohomematic==2025.12.4.
+E046,1.1,real,,high,composer.json has no coverage scripts any more.
+E047,1.1,real,,high,packages/EDA/package.json no longer has debug-eda-local.
+E048,1.1,real,,high,pyproject.toml now requires pulpcore>=3.105.0.
+E049,1.1,real,,high,Storybook is now 9.1.12.
+E050,1.1,real,,low,"The only file in Helpers/ was deleted, so the folder is gone; the note still sends shared code there."
+E051,1.1,not_real,moved_note_still_right,high,The note now says these files were deleted.
+E052,1.1,real,,high,Moved to frontend/app/src/modules/settings/controls/.
+E053,1.1,not_real,still_there,high,"The crate is still a workspace member, so the command still works."
+E054,1.1,real,,high,Directory.Build.props now targets net11.0.
+E055,1.1,real,,high,client_coordinator.py was deleted and the tree still lists it.
+E056,1.1,real,,high,packages/core was removed and the tree still lists it.
+E057,1.1,real,,high,internal/tools/registry.go was deleted.
+E058,1.1,real,,high,composer.json has no initialize script any more.
+E059,1.1,not_real,not_a_claim,low,"A naming-convention example ('e.g.'), not a statement that the component exists."
+E060,1.1,real,,high,composer.json now requires phpunit ~12.5.
+E061,1.1,real,,high,Only build:ui remains in package.json.
+E062,1.1,real,,high,cache_config.py was deleted.
+E063,1.1,real,,high,"The package moved to packages/v2/react, outside src/v2.x."
+E064,1.1,real,,high,global.json now pins SDK 9.0.306.
+E065,1.1,real,,high,apps/opik-frontend now uses vite ^8.0.0.
+E066,1.1,real,,high,composer.json has no tina4php script (only a bin entry).
+E067,1.1,real,,high,packages/EDA/package.json no longer has link-all.
+E068,1.1,real,,high,engines.node no longer allows Node 18.
+E069,1.1,real,,low,No _testData.ts remains and the line's link to the example file is dead; could be read as a naming convention only.
+E070,1.1,not_real,moved_note_still_right,high,The note now says docs/ is gone.
+E071,1.1,real,,high,embed.py was deleted.
+E072,1.1,not_real,moved_note_still_right,high,The note now says the script is gone.
+E073,1.1,real,,high,internal/permissions/ was deleted and the tree still lists it.
+E074,1.1,real,,high,Moved to scripts/dev-tools/pr-ref-gen.sh.
+E075,1.1,not_real,moved_note_still_right,high,The note after the commit no longer mentions buildext.
+E076,1.1,real,,high,The Makefile has no dist target.
+E077,1.1,real,,high,src/widgets/utils was deleted and the tree still lists utils/ under widgets/.
+E078,1.1,real,,high,Rules/WORKSPACE.md was removed from that path.
+E079,1.1,real,,high,Moved to fe/plugin/hive-udf.
+E080,1.1,real,,high,composer.json has a test script but no run-tests script.
+E081,1.1,real,,high,src/jest.config.js gone; only a root jest.config.js.
+E082,1.1,real,,high,SearchPlatform.kt was deleted and the tree still lists it.
+E083,1.1,real,,high,No vite.config.js anywhere after the commit.
+E084,1.1,real,,high,util/stats.py was deleted; only core/stats.py remains.
+E085,1.1,real,,high,packages/effect/package.json has no test script any more.
+E086,1.1,real,,high,package.json now requires react ^19.3.1.
+E087,1.1,real,,high,assets/scss/app.scss was deleted and the tree still lists it.
+E088,1.1,real,,high,tests/config.test.json was deleted.
+E089,1.1,real,,high,The Makefile has no test-goccy target.
+E090,1.1,real,,high,No GitPanel.tsx remains anywhere.
+E091,1.1,not_real,moved_note_still_right,high,The note after the commit no longer mentions safe-apps.
+E092,1.1,real,,high,tambo-cloud/package.json has no scripts and the root one has no hydra-api:start.
+E093,1.1,real,,high,pyproject now requires createrepo_c~=1.2.3.
+E094,1.1,real,,high,features/paragraph-borders was deleted and the table still lists it.
+E095,1.1,not_real,still_there,high,The line is in the TypeScript SDK section and sdks/typescript still requires ^5.7.2; only the frontend manifest changed.
+E096,1.1,real,,high,creds.ts was moved under llm-utils/depr/.
+E097,1.1,real,,high,SuperDoc.js no longer exists at that path.
+E098,1.1,not_real,not_a_claim,high,The path sits in a block headed 'Example structure'.
+E099,1.1,real,,low,No bundle has Resources/config/routing any more; could be read as a generic bundle template.
+E100,1.1,real,,high,package.json now has vue ^3.5.45 and the line still says Vue 2.
+E101,1.1,real,,high,The .sln was deleted.
+E102,1.1,real,,low,"The root prettier script is gone; the note now says pnpm prettier, which only reaches the bare binary."
+E103,1.1,real,,low,Dropzone.tsx moved to src/renderer/controls; the line is a record of an earlier fix.
+E104,1.1,not_real,not_a_claim,low,"The note says npm run e2e fails, which is still so without the script; it does not claim the script exists."
+E105,1.1,real,,low,The root prettier script is gone; pnpm prettier only reaches the bare binary.
+E106,1.1,real,,high,Moved to source/cpu/mc68k.
+E107,1.1,real,,high,.copilot/README.md was deleted and is still linked.
+E108,1.1,real,,high,The Makefile has no test-alltags target.
+E109,1.1,real,,high,The commit removed tinymce 5.10.9 and replaced it with Tiptap.
+E110,1.1,real,,high,The frontend now uses vitest ^5.0.0.
+E111,1.1,not_real,not_a_claim,low,A naming sample in an 'e.g.' list.
+E112,1.1,real,,high,test/unit was deleted and is still referenced.
+E113,1.1,real,,low,The named file is gone; it is cited with 'e.g.' but as an existing instance.
+E114,1.1,real,,high,microdf/_optional.py was deleted.
+E115,1.1,real,,high,The infra folder is gone and the tree still lists it.
+E116,1.1,real,,high,package.json has no events:map script.
+E117,1.1,real,,high,pkg/webhooks/exception was deleted.
+E118,1.1,not_real,not_a_claim,low,"'3.9-3.12' is a range of supported versions read without a minimum (case 7), although the project now requires 3.11."
+E119,1.1,real,,high,The fastlane folder was removed and the tree still lists Pluginfile.
+E120,1.1,real,,high,pyproject now requires fastapi>=0.100.0.
+E121,1.1,real,,high,packages/kit has test:unit but no test:unit:dev.
+E122,1.1,real,,high,entity_helpers.py was deleted.
+E123,1.1,real,,high,Only build:ui remains in package.json.
+E124,1.1,real,,high,global.json now pins SDK 11.0.100.
+E125,1.1,real,,high,Moved to .utility-scripts/; the note keeps scripts/.
+E126,1.1,real,,high,crates/goose/src/agents/agent.rs was removed.
+E127,1.1,real,,high,rstudio/rhel9-python-3.11 was deleted.
+E128,1.1,real,,high,SettingsAction.kt was deleted.
+E129,1.1,real,,high,config_loader.py was deleted and is still named.
+E130,1.1,real,,high,composer.json now requires laravel/framework ^13.0.
+E131,1.1,not_real,moved_note_still_right,high,The note's tree was changed to show app/ under apps/webapp/.
+E132,1.1,not_real,moved_note_still_right,high,The note after the commit no longer mentions subprojects.
+E133,1.1,real,,high,package.json has no lint script.
+E134,1.1,real,,high,internal/compact was deleted.
+E135,1.1,real,,high,CustomPromptCommand.java was deleted.
+E136,1.1,real,,high,The script is now demo:next:angular.
+E137,1.1,real,,high,"package.json has debugBuild, releaseBuild and lint only."
+E138,1.1,real,,high,go.mod now says go 1.25.0.
+E139,1.1,not_real,not_a_claim,low,'Java 11+ HttpClient' names the version that introduced the API (rule for feature versions); the pom targets 17.
+E140,1.1,real,,high,The justfile was deleted.
+E141,1.1,real,,high,"go.mod now requires 1.24.0, above the stated minimum 1.23."
+E142,1.1,real,,high,The Makefile has no clean target.
+E143,1.1,real,,high,No website:dev script remains; the note now says npm run website:dev.
+E144,1.1,real,,high,No public/ folder remains anywhere.
+E145,1.1,real,,high,Moved to modules/settings/.
+E146,1.1,real,,high,package.json now pins pnpm@9.15.9.
+E147,1.1,not_real,generated_or_local,high,"The note downloads dotnet-install.sh with wget just before running it, so the committed copy was not needed."
+E148,1.1,real,,high,The root package.json has no format:fix script.
+E149,1.1,real,,high,bootstrap is gone from package.json (Tabler 1.4 now).
+E150,1.1,real,,high,SettingsViewModel.kt was deleted.

@@ -1,0 +1,53 @@
+{
+ "grammar": "1.1",
+ "passes": [
+  "docs-pass-A",
+  "docs-pass-B"
+ ],
+ "agreement": {
+  "events": {
+   "full_answer": {
+    "n": 97,
+    "agreement": 0.9794,
+    "kappa": 0.8223,
+    "ci95": [
+     0.4799,
+     1.0
+    ]
+   },
+   "path": {
+    "n": 0,
+    "agreement": null,
+    "kappa": null,
+    "ci95": null
+   },
+   "command": {
+    "n": 0,
+    "agreement": null,
+    "kappa": null,
+    "ci95": null
+   },
+   "version": {
+    "n": 0,
+    "agreement": null,
+    "kappa": null,
+    "ci95": null
+   }
+  }
+ },
+ "verdicts": {},
+ "disagreements": {
+  "events": [
+   [
+    "E058",
+    "not_real",
+    "real"
+   ],
+   [
+    "E077",
+    "real",
+    "not_real"
+   ]
+  ]
+ }
+}

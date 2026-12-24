@@ -1,0 +1,16 @@
+# How the forecasts are scored
+
+Fixed on 24 December 2026, before a reader had the packet and before the counted run. Changed the same day, still before a reader had it: `Q17` was added, and the wording follows version 1.2 of the plan. Program: `score_forecast.py`. Not part of the packet, and not shown to a reader.
+
+1. **Sealing.** When both sheets are finished, `sha256sum forecast_*.csv > forecast-sheets.sha256` in this folder, committed before anything is compared. The program takes exactly the sealed sheets, no other and not fewer. What each reader opened is checked in its log; a reader who opened a file of the project outside the packet, or a page with results of this study, is left out and that is said.
+2. **What counts as the answer.** The main analysis on the held-out set, with the widened intervals of section 8.7 where a headline has them. `Q09`, `Q10` and `Q15` use the plain bootstrap interval. The label error is not in these answers.
+3. **Marks.** *Right:* the option that holds the estimate. *Near:* another option that the 95% interval also reaches; it is shown apart and never counted as right. *Wrong:* everything else. *Cannot say* is counted by itself. For the questions with a direction or an order there is no *near*.
+4. **Direction questions** (`Q04`, `Q05`, `Q08`, `Q12`, `Q16`, `Q17`). A direction is the answer only if the 95% interval excludes no difference (for `Q16`: lies beyond 2 checks per 100 uses) and the result does not hang on one repository (section 8.8). Otherwise "no clear ..." is right.
+5. **Order questions** (`Q03`, `Q07`). A kind is on top if its interval lies wholly above those of both others, also when each kind's most influential repository is left out. Otherwise "no clear order".
+6. **What the numbers are held against.** Guessing (4.3 of 17 right) and a sheet with the middle option everywhere.
+7. **The words in the paper.** For each question: "foreseen by every reader: measured here, not discovered", "foreseen by 1 of 2 readers", or "not foreseen by any of 2 readers". For the whole: *A* if every reader has at least 80% right (14 of 17): "a careful reader knew nearly all of it"; *C* if no reader beats the better of the two lines of point 6; *B* otherwise.
+8. **The change over the five quarters** (`Q08`, `Q09`, `Q10`) is foreseen by a reader who has `Q08` right and the other two right or near. If any reader foresaw it, it is never called surprising or unexpected, in any text. `Q17` is reported next to it: whether a reader also foresaw what is left of the change when 60 days are allowed.
+9. **Before the counted run** the sealed sheets are held against the slice, whose results are known (`--run ../data/stream/calib`). That is a rehearsal and no result, but it decides one thing: if it is case A, the study is described as a measurement and nothing in it as news. The study does not stop then, because its claims are sizes and costs, not surprise.
+10. Two readers are few. The marks describe these two sheets, not readers in general.
+
+Limits: the questions were written by the model that built the pipeline and knew the slice's results. The options are ordinary scales, but which things are asked could still tell a reader something, for example that the first and the last quarter are asked separately. The packet says that how often a thing is asked means nothing.

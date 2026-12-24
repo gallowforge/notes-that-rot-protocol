@@ -1,0 +1,40 @@
+{
+ "code": "bc00633f7e7caa522a1373763a624282727b4705b53ec81a38e6bbe016d90bcd",
+ "new_data_sets": 5000,
+ "limit": 0.1,
+ "with_a_significant_test": 263,
+ "share": 0.0526,
+ "wilson95": [
+  0.0526,
+  0.0467,
+  0.0591
+ ],
+ "by_test": {
+  "H2d hazard, comparison documents against instruction files (path)": {
+   "fitted": 5000,
+   "p_below_0.05": 270,
+   "significant_after_holm": 78
+  },
+  "H3a repair, command against path": {
+   "fitted": 3455,
+   "p_below_0.05": 207,
+   "significant_after_holm": 85
+  },
+  "H3b repair, version against path": {
+   "fitted": 3455,
+   "p_below_0.05": 236,
+   "significant_after_holm": 114
+  }
+ },
+ "only_sets_with_all_three_tests": {
+  "data_sets": 3455,
+  "with_a_significant_test": 239,
+  "share": 0.0692,
+  "wilson95": [
+   0.0692,
+   0.0612,
+   0.0781
+  ]
+ },
+ "kept": true
+}

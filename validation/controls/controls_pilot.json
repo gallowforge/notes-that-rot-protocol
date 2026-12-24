@@ -1,0 +1,192 @@
+{
+ "N1 claims that cannot break": {
+  "claims": 70,
+  "repositories": 44,
+  "went_stale": 0,
+  "cases": [],
+  "expected": "0",
+  "as_expected": true,
+  "share": 0.0
+ },
+ "N2 shuffled dates, path": {
+  "shuffles": 5000,
+  "mean_slope": -0.054,
+  "middle_95": [
+   -9.54,
+   9.69
+  ],
+  "real_slope": -17.69,
+  "real_slope_outside": true,
+  "permutation_p": 0.0002,
+  "standard_error_of_the_mean": 0.07,
+  "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+  "as_expected": true
+ },
+ "N2 shuffled dates, command": {
+  "fitted": false
+ },
+ "N2 shuffled dates, version": {
+  "fitted": false
+ },
+ "N3 repositories split by a coin": {
+  "splits": 20000,
+  "units": 189,
+  "events": 277,
+  "geometric_mean_hazard_ratio": 0.9993,
+  "share_with_p_below_0.05": 0.1616,
+  "factor_on_standard_errors_for_5_percent": 1.408,
+  "expected": "mean 0.95 to 1.05; share at most 0.10",
+  "as_expected": false
+ },
+ "N4 claims split by a coin per folder": {
+  "splits": 20000,
+  "units": 4675,
+  "events": 277,
+  "geometric_mean_hazard_ratio": 1.0012,
+  "share_with_p_below_0.05": 0.1137,
+  "factor_on_standard_errors_for_5_percent": 1.267,
+  "expected": "mean 0.95 to 1.05; share at most 0.10",
+  "as_expected": false
+ },
+ "N5 the coin splits for the bootstrap": {
+  "splits": 20000,
+  "expected": "share at most 0.10 for each (path claims)",
+  "rate of going stale, all follow-up, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.08,
+   "factor_on_intervals_for_5_percent": 1.085
+  },
+  "recall of the 30-day time-to-live, by use, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0688,
+   "factor_on_intervals_for_5_percent": 1.075
+  },
+  "H4 difference, by use, path": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0624,
+   "factor_on_intervals_for_5_percent": 1.059
+  },
+  "rate of going stale, all follow-up, command": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0725,
+   "factor_on_intervals_for_5_percent": 1.086
+  },
+  "recall of the 30-day time-to-live, by use, command": {
+   "splits": 19404,
+   "share_with_p_below_0.05": 0.0575,
+   "factor_on_intervals_for_5_percent": 1.024
+  },
+  "H4 difference, by use, command": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0666,
+   "factor_on_intervals_for_5_percent": 1.07
+  },
+  "rate of going stale, all follow-up, version": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.0585,
+   "factor_on_intervals_for_5_percent": 1.039
+  },
+  "recall of the 30-day time-to-live, by use, version": {
+   "splits": 19944,
+   "share_with_p_below_0.05": 0.0449,
+   "factor_on_intervals_for_5_percent": 0.966
+  },
+  "H4 difference, by use, version": {
+   "splits": 20000,
+   "share_with_p_below_0.05": 0.072,
+   "factor_on_intervals_for_5_percent": 1.091
+  },
+  "as_expected": true
+ },
+ "P1 the published table": {
+  "status": "not computed: this run has no replication mode"
+ },
+ "P2 two ends of the scale": {
+  "tables": 48,
+  "wrong": [],
+  "expected": "recall 1 at 1 check per use; recall 0 at 0 checks",
+  "as_expected": true
+ },
+ "calibrated": {
+  "factor_on_hazard_ratios": 1.408,
+  "factor_on_the_interval_of_H4_by_use": {
+   "path": 1.059,
+   "command": 1.07
+  },
+  "results": {
+   "H2d hazard, comparison documents against instruction files (path)": {
+    "hr": 2.0493,
+    "ci": [
+     1.1029,
+     3.8078
+    ],
+    "p": 0.023215,
+    "uncorrected_ci": [
+     1.3198,
+     3.182
+    ],
+    "uncorrected_p": 0.001393
+   },
+   "H4 structural trigger costs at most the margin more than a 7-day time-to-live (path)": {
+    "by_use": {
+     "est": 0.01372,
+     "ci": [
+      0.00433,
+      0.02743
+     ],
+     "uncorrected_ci": [
+      0.00485,
+      0.02667
+     ],
+     "p_against_the_margin": 0.3171
+    },
+    "by_repository": {
+     "est": -0.01395,
+     "ci": [
+      -0.03664,
+      0.00963
+     ],
+     "uncorrected_ci": [
+      -0.03664,
+      0.00963
+     ],
+     "p_against_the_margin": 0.00569
+    }
+   },
+   "H4 difference in checks per use, structural trigger minus 7-day time-to-live (command)": {
+    "by_use": {
+     "est": 0.03373,
+     "ci": [
+      0.01699,
+      0.06201
+     ],
+     "uncorrected_ci": [
+      0.01809,
+      0.06016
+     ],
+     "p_against_the_margin": 0.12375
+    },
+    "by_repository": {
+     "est": 0.02748,
+     "ci": [
+      -0.00188,
+      0.05779
+     ],
+     "uncorrected_ci": [
+      -0.00188,
+      0.05779
+     ],
+     "p_against_the_margin": 0.62833
+    }
+   }
+  },
+  "p_values": {
+   "H2d hazard, comparison documents against instruction files (path)": 0.023215194582663013,
+   "H3a repair, command against path": null,
+   "H3b repair, version against path": null,
+   "H2b hazard, command against path": null,
+   "H4 structural trigger costs at most the margin more than a 7-day time-to-live (path)": 0.3171,
+   "H4 difference in checks per use, structural trigger minus 7-day time-to-live (command)": 0.2475
+  }
+ }
+}

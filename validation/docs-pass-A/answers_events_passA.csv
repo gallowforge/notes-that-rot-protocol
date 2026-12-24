@@ -1,0 +1,98 @@
+item,grammar,event,why_not,confidence,note
+E001,1.1,real,,high,file deleted; line still names it as the one to copy
+E002,1.1,not_real,moved_note_still_right,high,the same commit rewrote the row: it now says not to add a CLAUDE.md
+E003,1.1,real,,high,folder docs/guide emptied of this file; link kept
+E004,1.1,real,,high,whole rust folder deleted; section kept
+E005,1.1,real,,high,file deleted; link kept
+E006,1.1,real,,high,file deleted; link kept
+E007,1.1,real,,high,file deleted; link kept
+E008,1.1,real,,high,file deleted; link kept
+E009,1.1,real,,high,folder deleted; still in the tree of the project
+E010,1.1,real,,high,image deleted; still embedded
+E011,1.1,real,,high,file deleted; still in the tree
+E012,1.1,real,,high,replaced by tf_compatibility.json; old name kept in the list
+E013,1.1,real,,low,path is written without src/; the file is gone from src/agentscope/app/_manager and its folder was renamed
+E014,1.1,real,,high,workflow file deleted; the list of workflows keeps it
+E015,1.1,real,,high,file deleted; still in the tree under hooks/
+E016,1.1,real,,high,moved to docs/source/engine/workflow; link kept
+E017,1.1,real,,high,folder deleted; still in the tree
+E018,1.1,real,,low,"folder and its pages deleted; the note's structure block still shows it as part of the repository, although the sentence itself speaks of where results are saved"
+E019,1.1,real,,high,file deleted; still in the tree
+E020,1.1,real,,high,"the tree was rewritten in the same commit and still shows libop/core, which is gone"
+E021,1.1,real,,high,file deleted; row kept
+E022,1.1,real,,high,file deleted; row kept
+E023,1.1,real,,high,image deleted; still embedded
+E024,1.1,real,,high,"moved into lisp/; the tree still shows it at the old place, too"
+E025,1.1,real,,high,file deleted; link kept
+E026,1.1,real,,high,file replaced; link kept
+E027,1.1,real,,high,image deleted; still embedded
+E028,1.1,real,,high,workflow file deleted; the list of workflows keeps it
+E029,1.1,real,,high,folder renamed to crates/buzz-test-client; old name kept
+E030,1.1,real,,high,file deleted; link kept
+E031,1.1,real,,high,file deleted; link kept
+E032,1.1,real,,high,the whole examples folder is gone; the list of its subfolders is kept
+E033,1.1,real,,high,moved to the root; the tree still shows it under code/
+E034,1.1,real,,high,file deleted; still recommended for reading
+E035,1.1,real,,high,moved to examples/editor/built-in-ui/comments; link kept
+E036,1.1,real,,high,file deleted; still in the tree
+E037,1.1,real,,high,folder deleted; still in the tree
+E038,1.1,real,,high,moved to docs/reference; link kept
+E039,1.1,real,,high,file deleted; still in the tree
+E040,1.1,real,,high,moved to mermaid/generation; link to this very file kept
+E041,1.1,real,,high,image deleted; still embedded
+E042,1.1,not_real,not_a_claim,low,the name stands as an example of a naming convention for new notebooks (2.1 case 1)
+E043,1.1,real,,high,file deleted; still named in the text
+E044,1.1,real,,high,replaced by eslint.config.js; link kept
+E045,1.1,real,,high,script deleted; still in the list of scripts
+E046,1.1,real,,high,moved to .../modern/Speech.java; instruction keeps the old path
+E047,1.1,real,,low,path is written without src/alfanous/; the file is gone and the program now writes to configs/__generated__/ instead
+E048,1.1,real,,high,replaced by cuda_compatibility.json; old name kept in the list
+E049,1.1,real,,high,sample folder moved away; row kept
+E050,1.1,real,,high,"file deleted; still under ""Key files"""
+E051,1.1,real,,high,file deleted; link kept
+E052,1.1,real,,high,moved to memory-bank/current; the tree shows the old place
+E053,1.1,not_real,not_a_claim,high,"the sentence says this folder should not be there and that a copy of it is stale; removing it makes the note right, not wrong (2.1 case 5)"
+E054,1.1,real,,low,"as E018: folder deleted, the structure block still shows it"
+E055,1.1,real,,high,folder deleted; still in the tree
+E056,1.1,real,,high,moved to examples/editor/built-in-ui/track-changes; link kept
+E057,1.1,real,,high,rule file deleted; heading and tree still name it
+E058,1.1,not_real,generated_or_local,low,"the file is what dump_schema.sh writes, and after the commit the script still writes to this place; that another line links to it as a file is a different claim"
+E059,1.1,real,,high,file deleted; link kept
+E060,1.1,real,,high,replaced by torch_compatibility.json; old name kept in the list
+E061,1.1,not_real,moved_note_still_right,high,the same commit rewrote the paragraph: guidance now lives in AGENTS.md
+E062,1.1,real,,high,moved to web/src/shared/constants; old path kept
+E063,1.1,real,,high,file deleted; still given as a file of shared/components
+E064,1.1,real,,high,folder deleted; still in the list
+E065,1.1,real,,high,now vite.config.ts; old name kept
+E066,1.1,real,,high,file deleted; link kept
+E067,1.1,real,,high,folder deleted; still in the list
+E068,1.1,real,,high,moved to mermaid/generation; link to this very file kept
+E069,1.1,real,,low,file deleted; the packing command still lists it
+E070,1.1,real,,high,moved to docs/usage; link kept
+E071,1.1,real,,high,file deleted; link kept
+E072,1.1,real,,high,folder deleted; row kept
+E073,1.1,real,,high,moved to memory-bank/current; the tree shows the old place
+E074,1.1,real,,high,file deleted; still in the tree
+E075,1.1,real,,high,folder gone; link kept
+E076,1.1,not_real,not_a_claim,low,the name stands as an example of a naming convention for new notebooks (2.1 case 1)
+E077,1.1,real,,low,"bare name for a file kept once per game; all copies left the repository with the engine, the sentence still says that it is added to here"
+E078,1.1,real,,low,"the only packet and its folder deleted; the structure block still shows the folder, although the sentence speaks of a file to be created"
+E079,1.1,real,,high,moved into functions/; link kept
+E080,1.1,real,,high,file deleted; still in the tree
+E081,1.1,real,,high,file deleted; link kept
+E082,1.1,real,,high,"file deleted; still under ""Key files"""
+E083,1.1,real,,high,folder deleted; row kept
+E084,1.1,real,,high,file deleted; link kept
+E085,1.1,real,,high,crate renamed to buzz-relay; old path kept
+E086,1.1,real,,high,crate renamed to buzz-relay; old path kept
+E087,1.1,real,,high,file deleted; still given as a file of shared/components
+E088,1.1,real,,high,file deleted; still in the tree
+E089,1.1,real,,high,moved to benchmarks/; link kept
+E090,1.1,real,,high,file deleted; link kept
+E091,1.1,real,,high,file deleted; the note still speaks of it as existing
+E092,1.1,real,,high,moved to bpmn/generation; link to this very file kept
+E093,1.1,real,,high,file deleted; link kept
+E094,1.1,real,,low,"path is written relative to skills/clean-code/; file deleted, row kept"
+E095,1.1,real,,high,workflow file deleted; the list of workflows keeps it
+E096,1.1,real,,high,moved to .utility-scripts; row kept
+E097,1.1,real,,high,moved to docs/contributing; link rewritten but still to the old place

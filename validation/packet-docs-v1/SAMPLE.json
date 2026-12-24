@@ -1,0 +1,18 @@
+{
+ "grammar": "1.1",
+ "seed": 20261234,
+ "runs": [
+  "calib",
+  "fresh215"
+ ],
+ "claims": 0,
+ "events": 97,
+ "still": 0,
+ "history_rules": "3",
+ "repositories": 45,
+ "per_repository_cap_in_a_stratum": 3,
+ "strata": {
+  "events/path": 97
+ },
+ "still_per_kind": {}
+}

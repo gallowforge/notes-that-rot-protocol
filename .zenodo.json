@@ -1,0 +1,21 @@
+{
+ "title": "Notes That Rot: how instruction files for coding agents go stale, and what each way of noticing it costs. Study protocol",
+ "upload_type": "publication",
+ "publication_type": "other",
+ "version": "1.2",
+ "creators": [
+  {
+   "name": "Husain, Ali"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "description": "<p>Study protocol, measuring instrument, calibration report and sample lists of a study of how instruction files for coding agents go stale in 4,000 public repositories: half are a random draw from the projects of a published dataset that had a context file for coding agents when it was scanned, between September 2025 and March 2026; half are drawn in fixed shares by popularity and language from what GitHub's search returned in December 2026, among projects that then held an instruction file. The two halves are reported apart as well as together, and together they stand for no wider population. Registered before the full data run. The code is under the MIT licence, the text under CC BY 4.0.</p>",
+ "keywords": [
+  "coding agents",
+  "software documentation",
+  "mining software repositories",
+  "survival analysis",
+  "study protocol"
+ ]
+}

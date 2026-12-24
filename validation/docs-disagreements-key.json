@@ -1,0 +1,14 @@
+[
+ {
+  "item": "D1",
+  "packet_item": "E058",
+  "reading_1": "A",
+  "reading_2": "B"
+ },
+ {
+  "item": "D2",
+  "packet_item": "E077",
+  "reading_1": "A",
+  "reading_2": "B"
+ }
+]

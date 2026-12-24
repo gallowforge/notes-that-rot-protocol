@@ -1,0 +1,33 @@
+{
+ "grammar": "1.1",
+ "seed": 20261224,
+ "runs": [
+  "calib",
+  "fresh215"
+ ],
+ "claims": 420,
+ "events": 150,
+ "still": 125,
+ "history_rules": "2",
+ "repositories": 291,
+ "per_repository_cap_in_a_stratum": 3,
+ "strata": {
+  "claims/path/true": 80,
+  "claims/path/false": 80,
+  "claims/path/nc": 40,
+  "claims/command/true": 44,
+  "claims/command/false": 44,
+  "claims/command/nc": 22,
+  "claims/version/true": 44,
+  "claims/version/false": 44,
+  "claims/version/nc": 22,
+  "events/path": 75,
+  "events/command": 45,
+  "events/version": 30
+ },
+ "still_per_kind": {
+  "path": 49,
+  "command": 38,
+  "version": 38
+ }
+}

@@ -1,0 +1,695 @@
+{"id": "C404", "answer": "true", "why": "defined"}
+{"id": "C292", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C356", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E059", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C082", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C160", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C073", "answer": "false", "why": "in no file that could define it"}
+{"id": "C145", "answer": "false", "why": "in no file that could define it"}
+{"id": "C053", "answer": "true", "why": "there"}
+{"id": "C226", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C094", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "C219", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C037", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C115", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C360", "answer": "true", "why": "defined"}
+{"id": "C288", "answer": "true", "why": "there"}
+{"id": "E039", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E136", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E024", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E063", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S099", "answer": "true", "why": "there"}
+{"id": "C417", "answer": "true", "why": "there"}
+{"id": "C398", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C007", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "E146", "before": ["true", "resolved or pinned"], "after": ["unsettled", "another minor version is resolved; the stated range may allow it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E044", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C125", "answer": "false", "why": "in no file that could define it"}
+{"id": "C177", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C224", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C409", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C048", "answer": "true", "why": "resolved or pinned"}
+{"id": "C312", "answer": "true", "why": "defined"}
+{"id": "C381", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S028", "answer": "true", "why": "defined"}
+{"id": "E130", "before": ["true", "resolved or pinned"], "after": ["false", "another version is resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C341", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C080", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C021", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C259", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "E042", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C085", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C367", "answer": "true", "why": "resolved or pinned"}
+{"id": "S040", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C109", "answer": "true", "why": "there"}
+{"id": "C218", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C105", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C244", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "C280", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C025", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C324", "answer": "true", "why": "there"}
+{"id": "C238", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E114", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C069", "answer": "false", "why": "in no file that could define it"}
+{"id": "C316", "answer": "false", "why": "in no file that could define it"}
+{"id": "C174", "answer": "true", "why": "there"}
+{"id": "C004", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "S002", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S124", "answer": "true", "why": "defined"}
+{"id": "C253", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E079", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C054", "answer": "true", "why": "there"}
+{"id": "C096", "answer": "true", "why": "there"}
+{"id": "C284", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C047", "answer": "true", "why": "there"}
+{"id": "E122", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C143", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C227", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E045", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C403", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S091", "answer": "true", "why": "there"}
+{"id": "C369", "answer": "true", "why": "there"}
+{"id": "S090", "answer": "true", "why": "resolved or pinned"}
+{"id": "C308", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C335", "answer": "unsettled", "why": "several files in one word"}
+{"id": "S113", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C257", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C118", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C093", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C184", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C018", "answer": "true", "why": "there"}
+{"id": "C108", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C263", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C349", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E078", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S004", "answer": "true", "why": "there"}
+{"id": "S103", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C128", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C175", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "E126", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C045", "answer": "true", "why": "defined"}
+{"id": "C301", "answer": "true", "why": "defined"}
+{"id": "E043", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C134", "answer": "true", "why": "there"}
+{"id": "C194", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E032", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E119", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C338", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E076", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E142", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S109", "answer": "false", "why": "in no file that could define it"}
+{"id": "S033", "answer": "true", "why": "resolved or pinned"}
+{"id": "C064", "answer": "true", "why": "resolved or pinned"}
+{"id": "C151", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C396", "answer": "true", "why": "defined"}
+{"id": "E020", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C057", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S094", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S057", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C220", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E088", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C420", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C302", "answer": "true", "why": "resolved or pinned"}
+{"id": "C383", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C168", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "C169", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "C026", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S118", "answer": "true", "why": "defined"}
+{"id": "C088", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S084", "answer": "true", "why": "there"}
+{"id": "C140", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C373", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "E038", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S101", "answer": "true", "why": "there"}
+{"id": "C330", "answer": "true", "why": "there"}
+{"id": "C295", "answer": "false", "why": "in no file that could define it"}
+{"id": "C269", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C336", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C250", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C197", "answer": "true", "why": "defined"}
+{"id": "E060", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S112", "answer": "true", "why": "there"}
+{"id": "C192", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "C189", "answer": "true", "why": "resolved or pinned"}
+{"id": "C178", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C347", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E084", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S062", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S065", "answer": "true", "why": "resolved or pinned"}
+{"id": "C239", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C200", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S072", "answer": "true", "why": "there"}
+{"id": "S110", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E035", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C022", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C152", "answer": "true", "why": "there"}
+{"id": "C276", "answer": "true", "why": "defined"}
+{"id": "S056", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C127", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C061", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C267", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C387", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C232", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C270", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E022", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E027", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E140", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E118", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S019", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E049", "before": ["true", "resolved or pinned"], "after": ["unsettled", "another minor version is resolved; the stated range may allow it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C095", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C183", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S035", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E025", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same text", "note_text": "Also update: src/shared/api.ts , src/shared/providers/providers.json , src/core/api/index.ts , webview-ui/.../providerUtils.ts , webview-ui/.../validate.ts , webview-ui/.../ApiOptions.tsx .", "answer": "unsettled"}
+{"id": "S042", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S044", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S066", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S106", "answer": "true", "why": "defined"}
+{"id": "S111", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S115", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C357", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C186", "answer": "false", "why": "in no file that could define it"}
+{"id": "E009", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree, submodules as before"], "note_after": "same text", "note_text": "4. Whitelist in src/core/prompts/system-prompt/variants/ /config.ts for each model family.", "answer": "real"}
+{"id": "E021", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C394", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C163", "answer": "true", "why": "there"}
+{"id": "E031", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C359", "answer": "unsettled", "why": "a range in package.json may allow it"}
+{"id": "C268", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E065", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E110", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C217", "answer": "false", "why": "in no file that could define it"}
+{"id": "E062", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same text", "note_text": "- Support modules ( optimization config/ , throttle.py , cache config.py , reporting utils.py , logging config.py , multi metric objective.py ) provide prompt structures, rate limiting, caching, console output, logging setup, and multi-metric aggregation.", "answer": "real"}
+{"id": "C090", "answer": "true", "why": "resolved or pinned"}
+{"id": "C407", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C139", "answer": "false", "why": "in no file that could define it"}
+{"id": "C182", "answer": "false", "why": "in no file that could define it"}
+{"id": "E095", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S012", "answer": "true", "why": "defined"}
+{"id": "S036", "answer": "true", "why": "defined"}
+{"id": "E030", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C325", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S026", "answer": "true", "why": "resolved or pinned"}
+{"id": "C070", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C389", "answer": "true", "why": "there"}
+{"id": "C328", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C137", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C418", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C036", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C344", "answer": "true", "why": "there"}
+{"id": "S010", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C123", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C348", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C272", "answer": "true", "why": "defined"}
+{"id": "C340", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C370", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C296", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E004", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E047", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E067", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C258", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E071", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree, submodules as before"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C033", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C279", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E003", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E096", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C251", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C122", "answer": "true", "why": "there"}
+{"id": "C077", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C289", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S015", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S043", "answer": "true", "why": "there"}
+{"id": "S107", "answer": "false", "why": "in no file that could define it"}
+{"id": "C205", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C333", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C212", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C191", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S045", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "S068", "answer": "false", "why": "in no file that could define it"}
+{"id": "E017", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C100", "answer": "false", "why": "in no file that could define it"}
+{"id": "C117", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C141", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C337", "answer": "true", "why": "resolved or pinned"}
+{"id": "E135", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C243", "answer": "true", "why": "defined"}
+{"id": "E056", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "only deeper, in another case or with an ending"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C153", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C203", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C419", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "S074", "answer": "true", "why": "defined"}
+{"id": "S121", "answer": "true", "why": "defined"}
+{"id": "E124", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E064", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E016", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E106", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same text", "note_text": "Emulation stack: DSP56300 emulator ( source/dsp56300/ , JIT via asmjit) + MC68K emulator ( source/mc68k/ , Musashi) form the core. Each synth has a device library that loads firmware ROMs, initializes processor memory, and handles MIDI/audio via HDI08.", "answer": "real"}
+{"id": "E101", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E137", "before": ["unsettled", "only in another folder's file"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C327", "answer": "true", "why": "defined"}
+{"id": "C352", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C155", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C264", "answer": "unsettled", "why": "the text is a pattern"}
+{"id": "S086", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E085", "before": ["unsettled", "the command names a workspace"], "after": ["unsettled", "the command names a workspace"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S071", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E147", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E090", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S048", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S100", "answer": "unsettled", "why": "several versions are installed"}
+{"id": "C013", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C346", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E034", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S013", "answer": "false", "why": "in no file that could define it"}
+{"id": "C052", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "S055", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S070", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C309", "answer": "true", "why": "defined"}
+{"id": "C415", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C351", "answer": "true", "why": "defined"}
+{"id": "C146", "answer": "true", "why": "resolved or pinned"}
+{"id": "E061", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E123", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E133", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S003", "answer": "true", "why": "there"}
+{"id": "E013", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S123", "answer": "true", "why": "there"}
+{"id": "E054", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C364", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C031", "answer": "true", "why": "defined"}
+{"id": "C195", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C014", "answer": "true", "why": "there"}
+{"id": "E083", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree, submodules as before"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S079", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C293", "answer": "unsettled", "why": "the text is a pattern"}
+{"id": "C278", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C230", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C154", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C010", "answer": "true", "why": "there"}
+{"id": "C366", "answer": "true", "why": "there"}
+{"id": "C414", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C015", "answer": "true", "why": "pattern matches"}
+{"id": "S031", "answer": "true", "why": "defined"}
+{"id": "C051", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C179", "answer": "true", "why": "there"}
+{"id": "C043", "answer": "true", "why": "there"}
+{"id": "C213", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S061", "answer": "true", "why": "resolved or pinned"}
+{"id": "C202", "answer": "true", "why": "there"}
+{"id": "C150", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S014", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S122", "answer": "true", "why": "there"}
+{"id": "C410", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "E105", "before": ["true", "defined"], "after": ["unsettled", "no script, but an installed tool of that name"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E010", "before": ["true", "resolved or pinned"], "after": ["false", "another version is resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S029", "answer": "true", "why": "defined"}
+{"id": "C311", "answer": "true", "why": "resolved or pinned"}
+{"id": "C345", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "C282", "answer": "true", "why": "there"}
+{"id": "C012", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C372", "answer": "true", "why": "there"}
+{"id": "C114", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C158", "answer": "false", "why": "in no file that could define it"}
+{"id": "C170", "answer": "false", "why": "in no file that could define it"}
+{"id": "S025", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S030", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "S096", "answer": "true", "why": "defined"}
+{"id": "E007", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C129", "answer": "false", "why": "in no file that could define it"}
+{"id": "C233", "answer": "true", "why": "defined"}
+{"id": "S077", "answer": "true", "why": "there"}
+{"id": "S102", "answer": "true", "why": "there"}
+{"id": "C363", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C147", "answer": "true", "why": "defined"}
+{"id": "E141", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "S054", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C201", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "C399", "answer": "true", "why": "defined"}
+{"id": "C397", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C378", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S006", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C046", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C087", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C040", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C119", "answer": "true", "why": "there, several files in one word"}
+{"id": "E082", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E128", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E150", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C162", "answer": "true", "why": "there"}
+{"id": "E053", "before": ["true", "defined"], "after": ["true", "defined"], "note_after": "same line", "note_text": null, "answer": "not_real"}
+{"id": "E005", "before": ["true", "there"], "after": ["false", "nowhere in the tree, submodules as before"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E116", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C402", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "E117", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C167", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C173", "answer": "true", "why": "there"}
+{"id": "C005", "answer": "true", "why": "defined"}
+{"id": "S059", "answer": "true", "why": "defined"}
+{"id": "C028", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C249", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C321", "answer": "false", "why": "in no file that could define it"}
+{"id": "C032", "answer": "false", "why": "in no file that could define it"}
+{"id": "E037", "before": ["true", "resolved or pinned"], "after": ["false", "another version is resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S039", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "E008", "before": ["true", "resolved or pinned"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same text", "note_text": "Current state : All JS uses a global leantime namespace with IIFE module pattern. ~7-8MB of JS loaded on every page (no code splitting). jQuery 3.7.1 + Bootstrap 2.x (ancient) still in use. TinyMCE 5.10.9 is 3.6MB alone. Both Moment.js and Luxon included (redundant). A file-based per-domain loading ", "answer": "unsettled"}
+{"id": "E109", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E089", "before": ["true", "defined"], "after": ["unsettled", "a file at the place cannot be decided by reading"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E002", "before": ["true", "defined"], "after": ["unsettled", "a file at the place cannot be decided by reading"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E108", "before": ["true", "defined"], "after": ["unsettled", "a file at the place cannot be decided by reading"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C395", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C091", "answer": "true", "why": "there"}
+{"id": "C030", "answer": "true", "why": "resolved or pinned"}
+{"id": "C059", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C124", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C157", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S009", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C339", "answer": "true", "why": "resolved or pinned"}
+{"id": "C011", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C078", "answer": "true", "why": "defined"}
+{"id": "E011", "before": ["true", "resolved or pinned"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C385", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C107", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C323", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S060", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S116", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E139", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C081", "answer": "unsettled", "why": "inside a submodule"}
+{"id": "C101", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C113", "answer": "unsettled", "why": "inside a submodule"}
+{"id": "C255", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C260", "answer": "unsettled", "why": "a range in package.json may allow it"}
+{"id": "S082", "answer": "true", "why": "defined"}
+{"id": "C099", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C060", "answer": "true", "why": "there"}
+{"id": "S058", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E074", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C215", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C256", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "C300", "answer": "true", "why": "there"}
+{"id": "C072", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C291", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S001", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S093", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C086", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C049", "answer": "true", "why": "defined"}
+{"id": "C254", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C240", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C379", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "C003", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C198", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C261", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C019", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "E112", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same text", "note_text": "PicGo is an Electron + Vue 3 desktop client. Source lives in src/ : src/main for main-process and IPC logic, src/renderer for Vue views, and src/universal for shared helpers ( types/ , events/constants.ts ). background.ts wires Electron Builder. Static assets and locale YAML files stay in public/ (a", "answer": "real"}
+{"id": "S104", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C079", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C228", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "C084", "answer": "true", "why": "there"}
+{"id": "C016", "answer": "true", "why": "there"}
+{"id": "C165", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "C303", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C058", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E104", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same text", "note_text": "npm test , npm run lint , and npm run e2e all fail — tsconfig.spec.json , karma.conf.js , and the whole e2e/ directory referenced by angular.json do not exist in the repo. The only spec file is src/app/app.component.spec.ts . Verify changes by running the dev server, not by running tests. If you nee", "answer": "real"}
+{"id": "C271", "answer": "true", "why": "there"}
+{"id": "E014", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E103", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E019", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E075", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "gone", "note_text": "the text stands in AGENTS.md", "answer": "unsettled"}
+{"id": "E132", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "gone", "note_text": "the text stands in AGENTS.md", "answer": "unsettled"}
+{"id": "C390", "answer": "true", "why": "resolved or pinned"}
+{"id": "C386", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C247", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C273", "answer": "true", "why": "defined"}
+{"id": "C144", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C225", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S092", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S017", "answer": "true", "why": "there"}
+{"id": "C138", "answer": "true", "why": "defined"}
+{"id": "E012", "before": ["unsettled", "another minor version is resolved; the stated range may allow it"], "after": ["false", "another version is resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C024", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C222", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C286", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "C310", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C365", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C388", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C067", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "E127", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C318", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "E120", "before": ["unsettled", "another minor version is resolved; the stated range may allow it"], "after": ["unsettled", "another minor version is resolved; the stated range may allow it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C358", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C412", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C111", "answer": "true", "why": "there"}
+{"id": "C196", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C216", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C326", "answer": "true", "why": "there"}
+{"id": "S105", "answer": "true", "why": "there"}
+{"id": "C314", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C110", "answer": "true", "why": "defined"}
+{"id": "C331", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C208", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C362", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C034", "answer": "false", "why": "in no file that could define it"}
+{"id": "C164", "answer": "false", "why": "in no file that could define it"}
+{"id": "C371", "answer": "false", "why": "in no file that could define it"}
+{"id": "C236", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S081", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E081", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C068", "answer": "false", "why": "in no file that could define it"}
+{"id": "C283", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E093", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E048", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C042", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C377", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S098", "answer": "true", "why": "there"}
+{"id": "C306", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C148", "answer": "true", "why": "there"}
+{"id": "C322", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C332", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C188", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C223", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C006", "answer": "true", "why": "there"}
+{"id": "C044", "answer": "true", "why": "there"}
+{"id": "E138", "before": ["true", "resolved or pinned"], "after": ["false", "another version is resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C376", "answer": "true", "why": "defined"}
+{"id": "C097", "answer": "true", "why": "defined"}
+{"id": "C298", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C391", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "S020", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S021", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S088", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C104", "answer": "true", "why": "there"}
+{"id": "C277", "answer": "true", "why": "there"}
+{"id": "C172", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C350", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C315", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C342", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C317", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C190", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "C380", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S011", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "S047", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S097", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S114", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "S120", "answer": "true", "why": "there"}
+{"id": "S075", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C204", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "E115", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C156", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C066", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C416", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E098", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C029", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "E052", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E145", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C149", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "C039", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C103", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "C206", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C406", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C098", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S064", "answer": "true", "why": "there"}
+{"id": "C142", "answer": "true", "why": "there"}
+{"id": "C210", "answer": "true", "why": "there"}
+{"id": "C017", "answer": "true", "why": "resolved or pinned"}
+{"id": "C305", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C374", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "E091", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "gone", "note_text": "the text stands in apps/drain-safe/AGENTS.md", "answer": "unsettled"}
+{"id": "S117", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "C393", "answer": "true", "why": "there"}
+{"id": "C229", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S018", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "S063", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S067", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S125", "answer": "true", "why": "there"}
+{"id": "C092", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C193", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C320", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "C304", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C413", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C181", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C281", "answer": "true", "why": "resolved or pinned"}
+{"id": "C382", "answer": "unsettled", "why": "no lock file or version file names it"}
+{"id": "S052", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "E068", "before": ["unsettled", "a minimum or an open range"], "after": ["unsettled", "a minimum or an open range"], "note_after": "same text", "note_text": "Code is ESM-first TypeScript targeting Node ≥ 18. Prettier enforces two-space indentation, trailing commas, and single quotes—lean on it rather than hand formatting. Prefer named exports, keep prompt IDs aligned with folder names, and store assets beside their entry points. Use camelCase for variabl", "answer": "unsettled"}
+{"id": "S076", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C126", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C132", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E033", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E144", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C384", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C368", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C319", "answer": "unsettled", "why": "abbreviated or a placeholder"}
+{"id": "S008", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S032", "answer": "true", "why": "defined"}
+{"id": "S034", "answer": "true", "why": "defined"}
+{"id": "S041", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S073", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S085", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S095", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S083", "answer": "true", "why": "resolved or pinned"}
+{"id": "E001", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E099", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "only deeper, in another case or with an ending"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E149", "before": ["true", "resolved or pinned"], "after": ["true", "resolved or pinned"], "note_after": "same line", "note_text": null, "answer": "not_real"}
+{"id": "C020", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C112", "answer": "false", "why": "in no file that could define it"}
+{"id": "C209", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C392", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S016", "answer": "true", "why": "resolved or pinned"}
+{"id": "C307", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "E087", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C116", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C041", "answer": "unsettled", "why": "no rule for this kind of command"}
+{"id": "C274", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C008", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C023", "answer": "true", "why": "resolved or pinned"}
+{"id": "S038", "answer": "false", "why": "in no file that could define it"}
+{"id": "E029", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C241", "answer": "false", "why": "in no file that could define it"}
+{"id": "C009", "answer": "true", "why": "resolved or pinned"}
+{"id": "C055", "answer": "unsettled", "why": "a file at the place cannot be decided by reading"}
+{"id": "C106", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C133", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S037", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C065", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S051", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C354", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C074", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C180", "answer": "unsettled", "why": "no rule for this kind of command"}
+{"id": "C176", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C207", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C408", "answer": "false", "why": "nowhere in the tree"}
+{"id": "E113", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same text", "note_text": "Many packages use .js files with JSDoc @typedef for type definitions (e.g., packages/superdoc/src/core/types/index.js ). These typedefs ARE the published type declarations — vite-plugin-dts generates .d.ts files from them.", "answer": "real"}
+{"id": "C214", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C056", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C159", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C211", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "C287", "answer": "false", "why": "in no file that could define it"}
+{"id": "C411", "answer": "true", "why": "there"}
+{"id": "C130", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "E121", "before": ["unsettled", "the command names a workspace"], "after": ["unsettled", "the command names a workspace"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E040", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C375", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S005", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "S024", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "C252", "answer": "true", "why": "there"}
+{"id": "C246", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "C262", "answer": "true", "why": "there"}
+{"id": "E092", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C071", "answer": "true", "why": "defined"}
+{"id": "C166", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E015", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E023", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E046", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C199", "answer": "true", "why": "there"}
+{"id": "C050", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C297", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C275", "answer": "unsettled", "why": "no rule for this kind of command"}
+{"id": "E026", "before": ["true", "resolved or pinned"], "after": ["unsettled", "another minor version is resolved; the stated range may allow it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C171", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "E058", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E066", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E080", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E050", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C248", "answer": "true", "why": "there"}
+{"id": "C237", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C353", "answer": "false", "why": "nowhere in the tree"}
+{"id": "C187", "answer": "true", "why": "there"}
+{"id": "C231", "answer": "true", "why": "resolved or pinned"}
+{"id": "S080", "answer": "true", "why": "defined"}
+{"id": "C290", "answer": "true", "why": "defined"}
+{"id": "C401", "answer": "true", "why": "defined"}
+{"id": "C221", "answer": "true", "why": "defined"}
+{"id": "S022", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "S053", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "S108", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C089", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C285", "answer": "true", "why": "there, several files in one word"}
+{"id": "C121", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C062", "answer": "true", "why": "there"}
+{"id": "C083", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C135", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "E069", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same text", "note_text": "- Colocate testData.ts next to the Playwright file when feeding structured props (typed, e.g. I appMenuList ) — [AppControlSingleMenu/tests/ testData.ts](src/components/AppControlMenus/AppControlSingleMenu/tests/ testData.ts).", "answer": "real"}
+{"id": "S023", "answer": "unsettled", "why": "several versions are installed"}
+{"id": "S089", "answer": "true", "why": "resolved or pinned"}
+{"id": "S119", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "E125", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same text", "note_text": "Keep token partials complete : Do not delete or slim down a styles/ variables.scss (under src/components/ , src/layouts/ , or src/pages/ — see SplashPage/styles/ variables.scss for a page -scoped example forwarded from [ quasar.variables.scss ](src/css/quasar.variables.scss)), a src/css/theme/quasar", "answer": "real"}
+{"id": "C329", "answer": "true", "why": "defined"}
+{"id": "C355", "answer": "true", "why": "resolved or pinned"}
+{"id": "E036", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same text", "note_text": "Playwright Electron userData : Component and E2E runs set TEST ENV ; the main process then uses %APPDATA%/<package.json name>/playwright-user-data (this repo: Roaming\\fantasia-archive\\playwright-user-data ), not fantasia-archive-dev . Specs use test.describe.serial ; each group’s test.beforeAll call", "answer": "real"}
+{"id": "C361", "answer": "unsettled", "why": "pattern without a match at the place"}
+{"id": "C027", "answer": "unsettled", "why": "no script, but an installed tool of that name"}
+{"id": "C294", "answer": "unsettled", "why": "no script, but an installed tool of that name"}
+{"id": "C002", "answer": "true", "why": "defined"}
+{"id": "E018", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same text", "note_text": "Electron desktop builds support app-wide shortcuts from the renderer : src/layouts/MainLayout.vue registers a capture-phase window keydown listener after S FaKeybinds().refreshKeybinds() succeeds (only when process.env.MODE === electron and window.faContentBridgeAPIs.faKeybinds exists; skipped in St", "answer": "real"}
+{"id": "C161", "answer": "unsettled", "why": "several files in one word"}
+{"id": "C185", "answer": "true", "why": "there"}
+{"id": "C245", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C299", "answer": "true", "why": "there"}
+{"id": "C102", "answer": "true", "why": "resolved or pinned"}
+{"id": "C120", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "C235", "answer": "false", "why": "another version is resolved or pinned"}
+{"id": "S007", "answer": "true", "why": "there"}
+{"id": "S087", "answer": "true", "why": "resolved or pinned"}
+{"id": "C234", "answer": "false", "why": "nowhere in the tree"}
+{"id": "S050", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C343", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C063", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C265", "answer": "true", "why": "there"}
+{"id": "C001", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "C242", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "E077", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "the name exists, in another place"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "C035", "answer": "true", "why": "there"}
+{"id": "E111", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "C131", "answer": "true", "why": "there"}
+{"id": "C076", "answer": "true", "why": "defined"}
+{"id": "C038", "answer": "true", "why": "defined"}
+{"id": "S078", "answer": "unsettled", "why": "only in another folder's file"}
+{"id": "S049", "answer": "unsettled", "why": "the command names a workspace"}
+{"id": "C075", "answer": "unsettled", "why": "another minor version is resolved; the stated range may allow it"}
+{"id": "C136", "answer": "true", "why": "resolved or pinned"}
+{"id": "E028", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "S069", "answer": "true", "why": "defined"}
+{"id": "C313", "answer": "false", "why": "in no file that could define it"}
+{"id": "S027", "answer": "unsettled", "why": "a minimum or an open range"}
+{"id": "S046", "answer": "unsettled", "why": "only deeper, in another case or with an ending"}
+{"id": "C400", "answer": "true", "why": "there"}
+{"id": "C334", "answer": "unsettled", "why": "the name exists, in another place"}
+{"id": "C266", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "C405", "answer": "unsettled", "why": "not found, but there are submodules"}
+{"id": "E057", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E073", "before": ["unsettled", "only deeper, in another case or with an ending"], "after": ["unsettled", "only deeper, in another case or with an ending"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E134", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E055", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": "reworded since it was written, untouched by this commit", "answer": "real"}
+{"id": "E129", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "other words", "note_text": "- Runtime config is loaded from /root/archi/configs/ by src/utils/config loader.py ; CLI deployments render under ~/.archi/archi-<name> (override with Archi DIR ).", "answer": "unsettled"}
+{"id": "E143", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "other words", "note_text": "npm run website:dev # Run docs site locally (Next.js)", "answer": "unsettled"}
+{"id": "E102", "before": ["true", "defined"], "after": ["unsettled", "no script, but an installed tool of that name"], "note_after": "other words", "note_text": "pnpm lint && pnpm prettier", "answer": "unsettled"}
+{"id": "E100", "before": ["unsettled", "no lock file or version file names it"], "after": ["unsettled", "no lock file or version file names it"], "note_after": "same line", "note_text": "reworded since it was written, untouched by this commit", "answer": "unsettled"}
+{"id": "E051", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "other words", "note_text": "AllowSubresourceForLegacyStatusWriter( status ) — the legacy status.go files holding Kyverno s", "answer": "unsettled"}
+{"id": "E086", "before": ["true", "resolved or pinned"], "after": ["unsettled", "another minor version is resolved; the stated range may allow it"], "note_after": "same line", "note_text": null, "answer": "unsettled"}
+{"id": "E070", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "other words", "note_text": "The site used to be published by committing a production build into docs/ ( npm run build-prod + a Publish changes commit) and pointing Pages at that directory. Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build ar", "answer": "unsettled"}
+{"id": "E072", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "other words", "note_text": "The site used to be published by committing a production build into docs/ ( npm run build-prod + a Publish changes commit) and pointing Pages at that directory. Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build ar", "answer": "unsettled"}
+{"id": "E006", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "other words", "note_text": "- 2.0 bez vrstev kompatibility: žádné aliasy tříd ( class-aliases.php je od 2.0.1 pryč; balíček ho nese jen jako „legacy“ pro aktualizace z 1.4–2.0), žádné staré adresy administrace ani", "answer": "unsettled"}
+{"id": "E041", "before": ["true", "there"], "after": ["false", "nowhere in the tree"], "note_after": "other words", "note_text": "- API usage examples : Reference .copilot/api-usage-examples.md", "answer": "unsettled"}
+{"id": "E107", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "other words", "note_text": "- Architecture documentation : See ARCHITECTURE.md and .copilot/README.md", "answer": "unsettled"}
+{"id": "E131", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": "reworded since it was written, untouched by this commit", "answer": "real"}
+{"id": "E148", "before": ["true", "defined"], "after": ["false", "in no file that could define it"], "note_after": "same line", "note_text": "reworded since it was written, untouched by this commit", "answer": "real"}
+{"id": "E097", "before": ["true", "there"], "after": ["false", "no longer at the place the note names"], "note_after": "same line", "note_text": null, "answer": "real"}
+{"id": "E094", "before": ["true", "there, but only deeper than the note says"], "after": ["false", "nowhere in the tree"], "note_after": "same line", "note_text": null, "answer": "real"}

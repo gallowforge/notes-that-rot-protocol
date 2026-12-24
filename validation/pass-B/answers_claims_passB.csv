@@ -1,0 +1,421 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+C001,1.1,yes,cannot_tell,,low,No build manifest for Qt in the file list; the repo's build is CMake and I did not find a manifest stating the Qt floor.
+C002,1.1,yes,true,,high,
+C003,1.1,yes,false,no,high,
+C004,1.1,yes,false,no,high,
+C005,1.1,yes,true,,low,Marked text and line 46 do not match the file (line 46 is an unrelated cmake option); the note's 'make spelling' is at line 348. doc/Makefile has the target.
+C006,1.1,yes,true,,high,
+C007,1.1,yes,false,no,high,package.json packageManager is pnpm@11.9.0.
+C008,1.1,yes,true,,high,
+C009,1.1,yes,false,no,low,
+C010,1.1,yes,true,,high,
+C011,1.1,no,,,low,"Node version of a CI job, not the project's own version claim (2.1 case 7)."
+C012,1.1,yes,false,no,high,
+C013,1.1,yes,false,yes,high,File is at components/GitPanel.tsx.
+C014,1.1,yes,true,,high,
+C015,1.1,yes,true,,high,
+C016,1.1,yes,true,,high,
+C017,1.1,yes,true,,high,
+C018,1.1,yes,true,,low,"Breadcrumb link '../../' resolves to an existing folder, though its label says presentation."
+C019,1.1,yes,true,,low,"Elided path; exists as data-sync-service/src/test/kotlin/.../e2e, and the note describes data-sync-service as the project."
+C020,1.1,no,,,high,Example of how to group screenshots.
+C021,1.1,no,,,high,"Identifier of a separately composed guideline, not a repository path."
+C022,1.1,no,,,high,"':3001' is a port number, not a version."
+C023,1.1,yes,true,,high,
+C024,1.1,yes,false,no,high,PythonScripts/ exists but has no package_rules.py.
+C025,1.1,no,,,high,File to be created.
+C026,1.1,yes,false,no,high,"tests/ has only Integration, Unit and bootstrap.php."
+C027,1.1,yes,true,,low,"'yarn vitest run' runs the vitest binary, not a script; vitest is a declared devDependency, so the command works."
+C028,1.1,no,,,high,"LAMMPS fix style name, not a path."
+C029,1.1,no,,,low,"'rotki/data' names another repository used as a submodule, not a path in this one."
+C030,1.1,yes,true,,high,
+C031,1.1,yes,true,,high,
+C032,1.1,yes,cannot_tell,,low,Target would be produced by CMake in build/ (generator).
+C033,1.1,no,,,high,Path inside a dependency.
+C034,1.1,yes,false,no,high,Only Makefile is core/Makefile and it has no huey-dev target.
+C035,1.1,yes,true,,high,
+C036,1.1,no,,,high,Path inside an installed Python package.
+C037,1.1,yes,false,no,low,"No project file references Moq at all (NSubstitute is used), so the stated dependency version is not there."
+C038,1.1,yes,true,,high,
+C039,1.1,yes,true,,high,
+C040,1.1,no,,,low,"./anariCat is the binary the build produces, not a file or script of the repository."
+C041,1.1,yes,true,,low,xtask is a workspace crate; the cargo alias comes from .cargo/config.toml.mustache (config.toml is generated and gitignored).
+C042,1.1,no,,,low,"Refers to type-hint syntax of Python 3.10+, not the version the project uses (2.1 case 7)."
+C043,1.1,yes,true,,high,
+C044,1.1,yes,true,,high,
+C045,1.1,yes,true,,high,
+C046,1.1,no,,,high,Version at which a ctest feature exists (2.1 case 7).
+C047,1.1,yes,true,,high,
+C048,1.1,yes,true,,high,
+C049,1.1,yes,true,,high,
+C050,1.1,yes,false,no,high,"pyproject requires-python >=3.12, stricter than 3.11+."
+C051,1.1,yes,true,,high,Under src/ as the layout tree says.
+C052,1.1,no,,,high,Example PR title.
+C053,1.1,yes,true,,high,
+C054,1.1,yes,true,,high,
+C055,1.1,yes,false,no,high,"Makefile has test/cockroach, not test-cockroach."
+C056,1.1,yes,false,no,high,No ui-components folder under apps/docs or elsewhere.
+C057,1.1,no,,,low,"Runtime output folder (agent_workspace/ is gitignored); the note tells the agent to write there, not that it is in the repository."
+C058,1.1,yes,true,,high,scripts/species.
+C059,1.1,no,,,high,"Package source key, not a path."
+C060,1.1,yes,true,,high,
+C061,1.1,yes,true,,high,"Shorthand for shaders/pointcloud.vert and .frag, both present."
+C062,1.1,yes,true,,high,
+C063,1.1,yes,false,yes,low,"Relative link has one '../' too few (resolves to src/data/widgets); the file is at src/widgets/editors/, as the link text says."
+C064,1.1,yes,true,,high,
+C065,1.1,yes,false,yes,low,Only under packages/styled-components/src/parser/; the note uses such short paths but never sets that folder as the parent.
+C066,1.1,no,,,high,Pattern example for co-located tests.
+C067,1.1,yes,false,no,low,No README.md directly under .github/; other README.md files are not clearly the one meant.
+C068,1.1,yes,false,no,high,No package.json defines test:browser (only test:browser:* variants).
+C069,1.1,no,,,low,"The claim as read is a make target 'or', which is a word inside a placeholder; the real command is eslint-fix (defined)."
+C070,1.1,no,,,high,"Local, untracked file by the note's own words."
+C071,1.1,yes,true,,high,react-sdk/package.json defines lint.
+C072,1.1,no,,,low,Local settings file to be copied from hc_settings.props.example.
+C073,1.1,no,,,high,"Generic list of possible build commands, not a statement about this repository."
+C074,1.1,no,,,low,"Illustrative co-location diagram ([feature] placeholders, example names), a pattern rather than the actual folders."
+C075,1.1,yes,true,,high,composer.json ^9.6 allows 9.6.24.
+C076,1.1,yes,true,,high,
+C077,1.1,yes,true,,high,Under src/ as the note's Source Structure section says.
+C078,1.1,yes,true,,high,
+C079,1.1,no,,,high,The virtual environment the command before creates.
+C080,1.1,no,,,low,"Describes what Tailwind 4 does with a syntax, not the version in use."
+C081,1.1,yes,true,,low,core is a git submodule; service/listenbrainz exists in the pinned submodule commit.
+C082,1.1,yes,true,,low,"main/idf_component.yml requires idf >=6.0.1, which allows 6.1."
+C083,1.1,no,,,high,"States where .NET 8 and later run, not the version in use (claim is from that aside)."
+C084,1.1,yes,true,,high,
+C085,1.1,no,,,high,API route.
+C086,1.1,yes,true,,high,Under tests/ per the tree.
+C087,1.1,no,,,high,Property names.
+C088,1.1,no,,,high,"Upgrade condition, not the version in use."
+C089,1.1,no,,,high,Version that introduced embed.
+C090,1.1,yes,true,,high,pom.xml source/target 21.
+C091,1.1,yes,true,,high,
+C092,1.1,yes,true,,low,Bare file name in the section about docs/lib/compose; it is there.
+C093,1.1,yes,cannot_tell,,low,package.json/pnpm catalog alias vite to @voidzero-dev/vite-plus-core@0.3.2; no manifest states the Vite version.
+C094,1.1,no,,,high,Placeholder path in an error-fix table.
+C095,1.1,yes,true,,high,Under doc/nacos/ as the sentence says.
+C096,1.1,yes,true,,high,
+C097,1.1,yes,true,,high,
+C098,1.1,yes,false,no,high,
+C099,1.1,no,,,low,"Marked text is a folder path with a space, cut into a 'script' by the program; not a command."
+C100,1.1,yes,false,no,high,package.json has no test script.
+C101,1.1,yes,true,,low,"core is a submodule; file is at core/media/media3/src/main/java/com/maxrave/media3/cast/, i.e. in the cast package of the module the sentence names."
+C102,1.1,yes,true,,high,
+C103,1.1,yes,true,,high,Run from frontend/ per the section.
+C104,1.1,yes,true,,low,tmp/ exists at the repository root.
+C105,1.1,no,,,high,InnerTube API endpoint name.
+C106,1.1,no,,,high,To be created.
+C107,1.1,no,,,low,./systemtest is a script the CMake build generates in the build directory (build output).
+C108,1.1,no,,,high,"Line of a flow diagram, not a path."
+C109,1.1,yes,true,,high,
+C110,1.1,yes,true,,high,
+C111,1.1,yes,true,,high,
+C112,1.1,yes,false,no,high,package.json has no dev-server script.
+C113,1.1,yes,false,no,high,core submodule's domain has no src/main/java and no usecase folder; the note gives it as the location for use cases.
+C114,1.1,yes,false,no,high,
+C115,1.1,no,,,high,Conditional generic advice ('If the project uses Gradle'); there is no gradlew.
+C116,1.1,yes,false,no,high,apps/ has only cli and the cloud submodule.
+C117,1.1,yes,false,no,high,package.json vite ^7.3.1.
+C118,1.1,no,,,low,JDK version of a CI job (2.1 case 7).
+C119,1.1,yes,true,,high,Shorthand for rd/geometry.h and .cpp under src/hdanari.
+C120,1.1,yes,true,,high,
+C121,1.1,no,,,high,Go module path of a dependency.
+C122,1.1,yes,true,,high,
+C123,1.1,yes,true,,high,
+C124,1.1,no,,,high,"Composer package name, not a path."
+C125,1.1,yes,false,no,high,packages/devextreme/package.json (and every other) lacks test-env.
+C126,1.1,no,,,low,"deploy.sh is inside the unpacked airgapped tarball (generated package), not the repository."
+C127,1.1,yes,false,yes,low,Bare file name; only libs/Common/Config.h exists and the section does not set up that folder.
+C128,1.1,yes,false,no,low,No src/gpu_utils.cu; the line reads as where GPU common functions live.
+C129,1.1,yes,false,no,high,Makefile has no helm-history or other helm-* release targets.
+C130,1.1,yes,true,,high,
+C131,1.1,yes,true,,high,
+C132,1.1,yes,true,,high,Under scoring_engine/checks/ per the heading.
+C133,1.1,no,,,high,Placeholder package path.
+C134,1.1,yes,true,,high,
+C135,1.1,yes,true,,high,
+C136,1.1,yes,true,,high,
+C137,1.1,no,,,high,Example of a path not to use.
+C138,1.1,yes,true,,high,
+C139,1.1,yes,false,no,high,The Makefile in python-sdk-docs has only build and dev.
+C140,1.1,yes,true,,high,Under internal/meta/ per the tree.
+C141,1.1,yes,false,no,high,src/components exists but has no modals folder.
+C142,1.1,yes,true,,high,
+C143,1.1,yes,false,no,high,docs/ holds only naming.md.
+C144,1.1,yes,true,,high,Under internal/render/ as the note's tree sets up.
+C145,1.1,yes,true,,low,'pnpm changeset' runs the changesets binary; @changesets/cli is a devDependency in js/package.json.
+C146,1.1,yes,true,,high,
+C147,1.1,yes,true,,high,
+C148,1.1,yes,true,,high,
+C149,1.1,no,,,high,Name pattern of a built bundle chunk.
+C150,1.1,yes,false,no,high,lib/agent has no tools/meta folder or exec.go under a meta folder.
+C151,1.1,yes,true,,high,"Under app/services/ai_backend/, named in the same sentence."
+C152,1.1,yes,true,,high,
+C153,1.1,no,,,high,Version that introduced context.WithoutCancel.
+C154,1.1,yes,false,no,high,"go.mod requires go 1.24.0, more than 1.14+."
+C155,1.1,yes,true,,low,10 bundle manifests require JavaSE-1.8.
+C156,1.1,yes,true,,high,
+C157,1.1,no,,,high,"Package source key, not a path."
+C158,1.1,yes,false,no,high,package.json has no lint:fix script.
+C159,1.1,no,,,high,Path on the developer's machine.
+C160,1.1,no,,,low,"Version stamp in an HTML comment on the directives, not a statement about a tool the project uses."
+C161,1.1,no,,,low,Local plan folder (.cursor/plans/ is gitignored).
+C162,1.1,yes,true,,high,
+C163,1.1,yes,true,,high,
+C164,1.1,yes,false,no,high,core/Makefile is the only Makefile and has no frontend-dev target.
+C165,1.1,no,,,high,Placeholder <bird> path pattern.
+C166,1.1,yes,cannot_tell,,low,Note asks for JDK 11 or higher; the Gradle file only states a 1.8 compile target.
+C167,1.1,no,,,high,Mentions an old reference that was wrong.
+C168,1.1,yes,true,,high,Listed as minimum; peerDependencies react-native >=0.78.0.
+C169,1.1,yes,true,,high,Listed as minimum; peerDependencies react >=19.0.0.
+C170,1.1,yes,false,no,high,package.json has no lint:fix script.
+C171,1.1,yes,false,no,high,"composer.json requires php >=8.1, more than >=8.0."
+C172,1.1,yes,false,no,high,"src/dnp3-go/internal has only clientapp, dnp3util and serverapp."
+C173,1.1,yes,true,,high,Under pkg/controllers/.
+C174,1.1,yes,true,,high,
+C175,1.1,no,,,high,RPC method name.
+C176,1.1,no,,,high,Route on an external documentation site.
+C177,1.1,yes,true,,high,Under /packages/ per the tree root.
+C178,1.1,no,,,low,Instruction for where to put a new ADR; nothing says the folder already exists.
+C179,1.1,yes,true,,high,
+C180,1.1,no,,,high,pytest is an external tool; the test path is a placeholder pattern.
+C181,1.1,yes,true,,high,"Under src/styles/, which the note names."
+C182,1.1,yes,false,no,high,The Makefile in python-sdk-docs has only build and dev.
+C183,1.1,yes,true,,low,Module/package shorthand for blade-gateway/src/main/java/.../gateway/filter/AuthFilter.java.
+C184,1.1,yes,false,no,high,No ai-debug script anywhere.
+C185,1.1,yes,true,,high,
+C186,1.1,yes,false,no,high,No changeset script in package.json.
+C187,1.1,yes,true,,high,
+C188,1.1,yes,true,,low,java-questdb-client is a submodule; its pinned core/pom.xml targets Java 11.
+C189,1.1,yes,true,,high,
+C190,1.1,no,,,high,API route.
+C191,1.1,yes,false,no,high,There is no src/routes/app folder.
+C192,1.1,no,,,high,WordPress filter name.
+C193,1.1,yes,true,,low,"Under docs/lib/compose/, which the section is about."
+C194,1.1,yes,true,,high,Package.swift uses swift-tools-version 6.0.
+C195,1.1,yes,false,no,high,"go.mod requires go 1.24.0, more than 1.23."
+C196,1.1,yes,true,,high,Target platform points at the Xtext 2.39.0 repository.
+C197,1.1,yes,true,,high,
+C198,1.1,yes,true,,high,
+C199,1.1,yes,true,,high,
+C200,1.1,no,,,high,"'The v0.6' is prose about a contract version, not a tool version."
+C201,1.1,no,,,low,Claim as read is a 'script' cut out of a brace list of data files; not a command (the three files do exist).
+C202,1.1,yes,true,,high,
+C203,1.1,no,,,high,Version that introduced sync.WaitGroup.Go.
+C204,1.1,yes,true,,high,
+C205,1.1,no,,,high,"Formula, not a command."
+C206,1.1,no,,,low,Listed under 'Example structure' of co-located tests.
+C207,1.1,no,,,high,"Requirements copied from a generic MCP client tutorial, not this repository."
+C208,1.1,no,,,low,"vendor/bin/pint is inside the dependency install folder, never committed (laravel/pint is in composer.json)."
+C209,1.1,yes,true,,high,
+C210,1.1,yes,true,,high,
+C211,1.1,yes,false,no,high,evals/package.json has no eval:gdpval script.
+C212,1.1,yes,true,,high,
+C213,1.1,no,,,low,Shown as an 'Example' of component folder structure.
+C214,1.1,yes,true,,low,super-editor is a sibling package; file path is packages/super-editor/src/editors/v1/extensions.
+C215,1.1,yes,true,,low,Only one Cargo.toml in the applications states rust-version (1.88).
+C216,1.1,yes,cannot_tell,,high,No manifest states a Maven version.
+C217,1.1,yes,false,no,high,No package.json defines test:e2e (the frontend has e2e).
+C218,1.1,no,,,high,Java 10 is where the APIs a library calls appeared.
+C219,1.1,no,,,high,Report file generated by the script at run time.
+C220,1.1,yes,true,,high,Root package.json engines node >= 22.15.0 < 23.
+C221,1.1,yes,true,,high,
+C222,1.1,no,,,low,Fuzz corpus is gitignored and restored from CI cache.
+C223,1.1,no,,,high,Prose ('converted/null buffers').
+C224,1.1,no,,,high,Placeholder fixture directory.
+C225,1.1,yes,true,,high,dashboard/src/components/ui/v2; the note's tree names ui/v2 under components/.
+C226,1.1,no,,,high,Run-time artifact layout.
+C227,1.1,yes,true,,high,manifest.json requires aiohomematic==2025.12.17.
+C228,1.1,no,,,high,URL route.
+C229,1.1,yes,true,,high,package.json volta pins yarn 1.22.22.
+C230,1.1,no,,,high,Test binary produced by the build.
+C231,1.1,yes,true,,high,
+C232,1.1,yes,true,,high,
+C233,1.1,yes,true,,high,
+C234,1.1,no,,,high,Prose 'q/k' in a diagram.
+C235,1.1,yes,true,,high,
+C236,1.1,no,,,high,Domain-name suffix.
+C237,1.1,no,,,high,Snapshot folder the enola tool writes at run time.
+C238,1.1,yes,true,,high,Under guidata/ per the tree root.
+C239,1.1,yes,false,yes,low,Only voltaire_bundler/gas/calldata_floor.py; this list does not set up voltaire_bundler/ as the parent.
+C240,1.1,yes,true,,high,requires-python >=3.12.
+C241,1.1,yes,false,no,high,package.json has no lint script.
+C242,1.1,no,,,low,Refers to where the upstream viewer.html sits in stock pdf.js; it is not vendored here.
+C243,1.1,yes,true,,high,
+C244,1.1,no,,,high,Placeholder <id> path pattern.
+C245,1.1,yes,false,yes,low,"Bare file name; only src/layouts/MainLayout.vue, and the section (src/scripts) does not set up that folder."
+C246,1.1,yes,true,,high,
+C247,1.1,no,,,high,URL route.
+C248,1.1,yes,true,,high,
+C249,1.1,yes,false,yes,high,The file is nodejs/lancedb/table.ts.
+C250,1.1,yes,true,,high,Under the tree's core/ (custom_auth).
+C251,1.1,no,,,high,Tag name.
+C252,1.1,yes,true,,high,
+C253,1.1,yes,true,,low,"Include prefix, relative to be/src where the note lives."
+C254,1.1,no,,,low,"vendor/bin/phpunit is inside the dependency install folder, never committed."
+C255,1.1,yes,false,yes,low,Only under composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/; this passage does not set up that parent.
+C256,1.1,yes,true,,high,[workspaceFolder] stands for the repository root; scripts/az-sub-init.sh exists.
+C257,1.1,yes,false,no,high,No baseline.xml or ktlint config folder.
+C258,1.1,no,,,high,Path in another repository (crux-core).
+C259,1.1,no,,,high,API route.
+C260,1.1,yes,true,,high,Peer range >=18 
+C261,1.1,no,,,low,Example of the kebab-case naming rule.
+C262,1.1,yes,true,,high,
+C263,1.1,yes,false,yes,low,"Relative link resolves to app/src/main/java/com/CLAUDE.md, which does not exist; the root CLAUDE.md is one or more levels higher."
+C264,1.1,yes,true,,high,bundles/*.tests folders exist.
+C265,1.1,yes,true,,high,
+C266,1.1,no,,,high,Generic React best-practices tree.
+C267,1.1,yes,true,,high,"shaders/selection.vert, .geom, .frag."
+C268,1.1,yes,true,,high,engines ^20.18.0 
+C269,1.1,no,,,low,"'Angular v6' is MSAL Angular's own major version, not the Angular framework."
+C270,1.1,no,,,high,"Slash-command (skill) name, not a path."
+C271,1.1,yes,true,,high,
+C272,1.1,yes,true,,high,
+C273,1.1,yes,true,,high,dashboard/package.json build.
+C274,1.1,yes,false,no,low,"No ./git (nor runner, bin/git, scripts/committer); the tools block looks carried over from a shared agent-scripts setup."
+C275,1.1,no,,,low,'unittest' is the standard-library runner (the test module itself is not the claim as read).
+C276,1.1,yes,true,,high,
+C277,1.1,yes,true,,high,
+C278,1.1,no,,,high,Test binary produced by the qmake build.
+C279,1.1,no,,,high,Config option names.
+C280,1.1,no,,,high,"Licence name, not a tool version."
+C281,1.1,yes,true,,high,
+C282,1.1,yes,true,,high,
+C283,1.1,yes,true,,high,.config/dotnet-tools.json pins csharpier 1.3.0.
+C284,1.1,yes,true,,high,
+C285,1.1,yes,true,,high,
+C286,1.1,yes,true,,high,manifest.json minAppVersion 1.13.0.
+C287,1.1,no,,,low,"Command to run from the root of the surrounding Orbit monorepo, outside this repository."
+C288,1.1,yes,true,,high,
+C289,1.1,yes,true,,high,Under src/analysis/ per the heading.
+C290,1.1,yes,true,,high,apps/webapp/package.json defines test.
+C291,1.1,yes,false,yes,high,The script is Build/libHttpClient.Linux/libHttpClient_Linux.bash.
+C292,1.1,no,,,low,Names the version in which the features appeared (2.1 case 7).
+C293,1.1,yes,true,,high,app/routes/auth.* files exist.
+C294,1.1,yes,true,,low,'yarn vitest run' runs the binary of the declared vitest devDependency.
+C295,1.1,no,,,high,':tag' is a placeholder.
+C296,1.1,no,,,low,Says a reading behaves like RDKit 2026.03; not the version in use.
+C297,1.1,no,,,low,Claim as read is a 'script' cut from a mock HTML file name given as an example ('a mock like ...'); no uimock folder is committed.
+C298,1.1,no,,,high,Placeholder package 'category' in a single-test example.
+C299,1.1,yes,true,,high,
+C300,1.1,yes,true,,high,
+C301,1.1,yes,true,,high,ui/goose2/justfile has build.
+C302,1.1,yes,true,,high,jest ^29.7.0.
+C303,1.1,yes,true,,high,engines npm >=6 <7.
+C304,1.1,no,,,high,Profile URL fragment.
+C305,1.1,no,,,high,"Slash-joined list of UI stacks, not a path."
+C306,1.1,no,,,high,Describes the 3.x to main rename; src/Quartz/SPI/ is the old layout.
+C307,1.1,no,,,low,"Bootstrap 4 is named as what the UI is being rewritten away from, not a version the project claims to use."
+C308,1.1,no,,,low,"Package import specifier (export subpath), not a file path."
+C309,1.1,yes,true,,high,
+C310,1.1,no,,,high,"File-name role suffix, not a file."
+C311,1.1,yes,true,,high,
+C312,1.1,yes,true,,high,
+C313,1.1,yes,false,no,high,No ai:check script in package.json.
+C314,1.1,yes,false,no,high,No escape-scanner file anywhere in the tree.
+C315,1.1,no,,,high,"MCP method name, not a path."
+C316,1.1,no,,,low,"Claim as read is target 'you', a fragment of the placeholder text in `make eslint-fix dir=<...>`."
+C317,1.1,no,,,high,Created by the runner in a gitignored work directory.
+C318,1.1,no,,,high,"Run artifact written by the workflow, not committed."
+C319,1.1,no,,,high,Placeholder path.
+C320,1.1,no,,,high,"Record of a hand test on certain Node versions, not the version in use."
+C321,1.1,yes,cannot_tell,,low,CMake-generated make target: CMakeLists.txt defines add_custom_target(cppcheck).
+C322,1.1,yes,false,no,high,"core/pom.xml compiles with javac.target 17, above the stated minimum 11."
+C323,1.1,no,,,high,Script generated by the build.
+C324,1.1,yes,true,,high,
+C325,1.1,yes,true,,low,"Relative import pattern; from apps/console it resolves to console/packages, which exists."
+C326,1.1,yes,true,,high,
+C327,1.1,yes,true,,high,
+C328,1.1,no,,,high,System path on the running machine.
+C329,1.1,yes,true,,high,
+C330,1.1,yes,true,,high,
+C331,1.1,yes,true,,high,.nvmrc and .tool-versions give 24.15.0.
+C332,1.1,yes,true,,low,Submodule java-questdb-client: its build and CLAUDE.md keep a Java 8 floor (1.8 profile).
+C333,1.1,no,,,high,"File extension, not a file."
+C334,1.1,no,,,high,"Repository slug, not a path."
+C335,1.1,no,,,high,"Component event names, not a path."
+C336,1.1,no,,,high,"'Angular v5' is read out of 'MSAL Angular v5' (the library's own major), not an Angular version."
+C337,1.1,yes,true,,low,The quoted table line is not in the file at this commit; the one-line note says 'TailwindCSS 4.1' and package.json has ^4.1.18.
+C338,1.1,no,,,low,Destination for documents to be written; nothing says the folder already exists and it does not.
+C339,1.1,yes,true,,high,
+C340,1.1,no,,,high,landing/ is stated to be in a private repository root.
+C341,1.1,yes,true,,high,apps/staff-ios/project.yml sets SWIFT_VERSION 6.0.
+C342,1.1,no,,,high,"Names a version that is blocked, not one the project uses."
+C343,1.1,yes,cannot_tell,,low,No manifest states a PowerShell version.
+C344,1.1,yes,true,,high,
+C345,1.1,yes,true,,high,turbo is a dependency; turbo.json and libs/generated define backend-graphql.
+C346,1.1,no,,,high,Version where the automatic JSX runtime appeared.
+C347,1.1,no,,,low,Folder for future ADRs; nothing says it exists and it does not.
+C348,1.1,yes,true,,high,Under tests/ext/langgraph/ as the tree sets up.
+C349,1.1,yes,false,yes,high,Relative link has one ../ too few for the note's folder; the file is at com/empathy/ai/domain/usecase/CLAUDE.md.
+C350,1.1,yes,false,no,high,src/plc4x-client/go.mod requires go 1.27.
+C351,1.1,yes,true,,high,
+C352,1.1,yes,true,,high,Under packages/db/ per the heading line.
+C353,1.1,no,,,high,"Local secrets file, not committed."
+C354,1.1,yes,false,yes,high,The file is at packages/db/src/schema.ts.
+C355,1.1,yes,true,,high,
+C356,1.1,no,,,high,Feature-exists version ('Vue 3.4+ features').
+C357,1.1,yes,true,,high,Under variants/ as the previous line sets up.
+C358,1.1,yes,true,,high,Under browser/flagr-ui/src/ per the heading.
+C359,1.1,yes,true,,high,engines.node is exactly this range.
+C360,1.1,yes,true,,high,
+C361,1.1,yes,true,,low,Per-component pattern; _tests/*.playwright.test.ts files exist beside components.
+C362,1.1,no,,,high,"Local virtualenv, not committed."
+C363,1.1,no,,,high,"Config key, not a path."
+C364,1.1,yes,false,no,high,ci/ has no run_mypy.sh.
+C365,1.1,yes,true,,low,"Root pom elasticsearch.version 7.17.25 (a client library version, the nearest statement)."
+C366,1.1,yes,true,,high,
+C367,1.1,yes,true,,high,
+C368,1.1,yes,true,,high,
+C369,1.1,yes,true,,high,
+C370,1.1,yes,true,,high,@docusaurus/core 3.10.0.
+C371,1.1,yes,false,no,high,"core/Makefile defines tail-log, not tail-logs."
+C372,1.1,yes,true,,high,
+C373,1.1,no,,,low,"Statement about Ruby 3.2's behaviour (it has no prism), not a version claim the project states there."
+C374,1.1,yes,true,,high,
+C375,1.1,no,,,high,CSS utility class.
+C376,1.1,yes,true,,high,
+C377,1.1,yes,false,no,low,"Note says '4.7.2/4.8'; every .NET Framework target in the csproj files is net48, higher than 4.7.2."
+C378,1.1,yes,true,,low,Only install/docker/backend/Dockerfile (FROM python:3.12) states a version.
+C379,1.1,yes,false,no,high,"package.json next ^16.1.6, which does not allow 16.0.0."
+C380,1.1,yes,true,,high,"Under server_realtime_auth, named in the same parenthesis."
+C381,1.1,yes,false,no,high,No GUIDELINES.md anywhere in the tree.
+C382,1.1,yes,false,no,high,No .tool-versions at the root; engines.node is >=20.10.0.
+C383,1.1,yes,true,,high,
+C384,1.1,yes,false,no,low,No test_gacha.py anywhere; could also be read as a usage example of running one test file.
+C385,1.1,no,,,high,Naming placeholder for new migrations.
+C386,1.1,no,,,high,Upgrade plan target.
+C387,1.1,yes,false,no,high,libs/ has no SFM folder.
+C388,1.1,yes,true,,high,
+C389,1.1,yes,true,,high,
+C390,1.1,yes,true,,high,packageManager yarn@1.22.19.
+C391,1.1,yes,false,no,low,No file named tmpl.yaml under internal/impl/*/; only *.tmpl.yaml suffixed files.
+C392,1.1,no,,,low,bin/ is composer's bin-dir; phpstan is installed there from a dependency and not committed.
+C393,1.1,yes,true,,high,
+C394,1.1,yes,true,,high,csproj files target net10.0.
+C395,1.1,no,,,high,Negative: the note says the files are not there.
+C396,1.1,yes,true,,high,
+C397,1.1,yes,true,,high,
+C398,1.1,yes,false,no,high,No BUILD-SYSTEM-GUIDE.md anywhere in the tree.
+C399,1.1,yes,true,,high,
+C400,1.1,yes,true,,high,
+C401,1.1,yes,true,,high,
+C402,1.1,no,,,low,"Output folder for test results, created by test runs."
+C403,1.1,yes,false,no,high,manifest.json requires aiohomematic==2025.12.20.
+C404,1.1,yes,true,,high,
+C405,1.1,no,,,high,Binary produced by the build.
+C406,1.1,no,,,high,Inside a block headed 'Example structure'.
+C407,1.1,yes,true,,high,Under sdks/code_generation/ per the heading.
+C408,1.1,no,,,high,Pasted generic MCP client documentation about another project.
+C409,1.1,no,,,high,The note says boot/dom0-bench lives on the bench branch; it is not in this commit.
+C410,1.1,yes,true,,high,
+C411,1.1,yes,true,,high,
+C412,1.1,yes,false,no,high,package.json eslint ^10.11.0.
+C413,1.1,no,,,high,"MCP method name, not a path."
+C414,1.1,yes,false,yes,high,"The folder is iTerm2XCTests/ at the root, not under tests/."
+C415,1.1,yes,true,,high,Under tests/ as the tree sets up.
+C416,1.1,yes,true,,high,Under src/features/ per the heading.
+C417,1.1,yes,true,,high,
+C418,1.1,yes,true,,high,apps/crowi-web react 19.2.3.
+C419,1.1,no,,,high,Version that introduced a language feature.
+C420,1.1,yes,cannot_tell,,low,"No POM states a Spring Framework version; it comes from Spring Boot 4.0.5's BOM (outside knowledge: that ships 7.x, so probably false)."

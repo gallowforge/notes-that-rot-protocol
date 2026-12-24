@@ -1,0 +1,32 @@
+flat share - the recorded 18 data sets
+  pipeline, crude                                  mean +0.977  standard error 0.464  spread between sets 1.97
+  truth, crude                                     mean +0.977  standard error 0.464  spread between sets 1.97
+  pipeline, adjusted_for_claim_age                 mean +1.028  standard error 0.523  spread between sets 2.22
+  truth, adjusted_for_claim_age                    mean +1.028  standard error 0.523  spread between sets 2.22
+  pipeline, adjusted_for_claim_age, inside repositories mean +0.707  standard error 0.667  spread between sets 2.83
+  truth, adjusted_for_claim_age, inside repositories mean +0.707  standard error 0.667  spread between sets 2.83
+  largest difference between pipeline and truth in one data set: 0.0
+flat share - 9000 new data sets, truth only
+  crude                                            mean -0.023  standard error 0.019  spread between sets 1.80
+      groups of 18 sets with a mean of +0.98 or more away from 0: 1.8% of 500;  outside the limit of 1: 1.4%;  intervals that contain 0: 94.3%
+  adjusted_for_claim_age                           mean -0.024  standard error 0.020  spread between sets 1.88
+      groups of 18 sets with a mean of +1.03 or more away from 0: 1.8% of 500;  outside the limit of 1: 1.8%;  intervals that contain 0: 93.8%
+  adjusted_for_claim_age, inside repositories      mean -0.039  standard error 0.026  spread between sets 2.45
+      groups of 18 sets with a mean of +0.71 or more away from 0: 21.2% of 500;  outside the limit of 1: 8.4%;  intervals that contain 0: 93.7%
+  share left stale by quarter, pooled: {'2025Q4': 0.5021, '2026Q1': 0.4997, '2026Q2': 0.5007, '2026Q3': 0.5004, '2026Q4': 0.5001}
+nothing - the recorded 18 data sets
+  pipeline, crude                                  mean +0.676  standard error 0.554  spread between sets 2.35
+  truth, crude                                     mean +0.676  standard error 0.554  spread between sets 2.35
+  pipeline, adjusted_for_claim_age                 mean +0.862  standard error 0.552  spread between sets 2.34
+  truth, adjusted_for_claim_age                    mean +0.862  standard error 0.552  spread between sets 2.34
+  pipeline, adjusted_for_claim_age, inside repositories mean +0.572  standard error 0.877  spread between sets 3.72
+  truth, adjusted_for_claim_age, inside repositories mean +0.572  standard error 0.877  spread between sets 3.72
+  largest difference between pipeline and truth in one data set: 0.0
+nothing - 9000 new data sets, truth only
+  crude                                            mean -0.027  standard error 0.021  spread between sets 1.99
+      groups of 18 sets with a mean of +0.68 or more away from 0: 14.6% of 500;  outside the limit of 1: 2.8%;  intervals that contain 0: 94.0%
+  adjusted_for_claim_age                           mean -0.024  standard error 0.022  spread between sets 2.07
+      groups of 18 sets with a mean of +0.86 or more away from 0: 8.0% of 500;  outside the limit of 1: 3.6%;  intervals that contain 0: 94.1%
+  adjusted_for_claim_age, inside repositories      mean -0.027  standard error 0.029  spread between sets 2.75
+      groups of 18 sets with a mean of +0.57 or more away from 0: 35.4% of 500;  outside the limit of 1: 10.0%;  intervals that contain 0: 93.3%
+  share left stale by quarter, pooled: {'2025Q4': 0.5004, '2026Q1': 0.5009, '2026Q2': 0.4996, '2026Q3': 0.4995, '2026Q4': 0.4994}

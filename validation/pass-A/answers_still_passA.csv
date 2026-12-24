@@ -1,0 +1,126 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+S001,1.1,yes,true,,high,
+S002,1.1,yes,true,,low,relative to the include root be/src
+S003,1.1,yes,true,,high,
+S004,1.1,yes,true,,high,
+S005,1.1,yes,false,yes,high,
+S006,1.1,yes,true,,low,
+S007,1.1,yes,true,,high,
+S008,1.1,yes,true,,high,
+S009,1.1,no,,,low,names the PHP version a language feature belongs to
+S010,1.1,yes,true,,high,
+S011,1.1,yes,true,,high,
+S012,1.1,yes,true,,high,
+S013,1.1,yes,false,no,high,
+S014,1.1,yes,false,yes,high,
+S015,1.1,yes,false,no,high,the package now has rspack.config.js
+S016,1.1,yes,true,,high,
+S017,1.1,yes,true,,high,
+S018,1.1,yes,false,no,high,
+S019,1.1,yes,true,,low,"under packages/react/src/styled-system, named above it"
+S020,1.1,yes,true,,high,
+S021,1.1,yes,false,no,high,
+S022,1.1,yes,false,no,high,
+S023,1.1,yes,true,,high,
+S024,1.1,yes,true,,low,"defined in packages/db, which the lines below name with -w"
+S025,1.1,yes,false,no,high,
+S026,1.1,yes,true,,high,
+S027,1.1,yes,true,,high,
+S028,1.1,yes,true,,high,
+S029,1.1,yes,true,,high,
+S030,1.1,yes,true,,high,
+S031,1.1,yes,true,,high,
+S032,1.1,yes,true,,high,
+S033,1.1,yes,true,,high,
+S034,1.1,yes,true,,high,
+S035,1.1,no,,,low,"a range of supported versions (codebook 2.1, case 7)"
+S036,1.1,yes,true,,high,
+S037,1.1,yes,false,no,high,
+S038,1.1,yes,false,no,high,
+S039,1.1,yes,false,no,high,
+S040,1.1,yes,true,,high,in the Verba/ app folder the section is about
+S041,1.1,yes,true,,high,
+S042,1.1,yes,false,yes,low,only in apps/vscode/package.json
+S043,1.1,yes,true,,high,
+S044,1.1,yes,false,yes,high,
+S045,1.1,yes,false,no,high,
+S046,1.1,yes,true,,low,in the workspace folder the document describes
+S047,1.1,no,,,low,tag of a container image for a demo service
+S048,1.1,yes,false,no,high,
+S049,1.1,yes,true,,high,
+S050,1.1,no,,,high,the note says no such file is used
+S051,1.1,yes,true,,high,
+S052,1.1,yes,false,no,high,
+S053,1.1,yes,true,,high,
+S054,1.1,yes,false,no,high,
+S055,1.1,yes,false,yes,high,
+S056,1.1,yes,true,,high,"under src/pudl, named above the list"
+S057,1.1,yes,true,,low,the integration tests target net48 and net8.0
+S058,1.1,yes,false,no,high,
+S059,1.1,yes,true,,high,
+S060,1.1,yes,true,,high,
+S061,1.1,yes,true,,high,
+S062,1.1,yes,true,,low,tree entry; the list flattens src/ and lib/
+S063,1.1,no,,,low,the note says the file is found in Git's history
+S064,1.1,yes,true,,high,
+S065,1.1,yes,true,,high,
+S066,1.1,yes,false,yes,low,only in apps/vscode/package.json
+S067,1.1,yes,true,,low,in packages/clover/src/ui
+S068,1.1,yes,false,no,high,
+S069,1.1,yes,true,,high,
+S070,1.1,yes,false,yes,low,bare file name; it is in src/layers/proportional-symbol
+S071,1.1,yes,true,,low,
+S072,1.1,yes,true,,high,
+S073,1.1,yes,true,,high,
+S074,1.1,yes,true,,high,
+S075,1.1,yes,true,,high,
+S076,1.1,yes,true,,low,"under src/, named for the same folder higher up"
+S077,1.1,yes,true,,high,
+S078,1.1,yes,true,,high,
+S079,1.1,yes,true,,high,"under backend/, the root of the tree"
+S080,1.1,yes,true,,high,
+S081,1.1,yes,false,no,high,
+S082,1.1,yes,true,,high,
+S083,1.1,yes,true,,high,
+S084,1.1,yes,true,,high,
+S085,1.1,yes,true,,high,
+S086,1.1,yes,true,,high,
+S087,1.1,yes,true,,high,
+S088,1.1,yes,false,no,high,
+S089,1.1,yes,true,,high,
+S090,1.1,yes,true,,low,
+S091,1.1,yes,true,,high,
+S092,1.1,yes,true,,high,
+S093,1.1,yes,true,,high,
+S094,1.1,yes,true,,high,
+S095,1.1,yes,true,,high,
+S096,1.1,yes,true,,high,
+S097,1.1,yes,true,,low,"in internal/clientapp and internal/serverapp, both named in the note"
+S098,1.1,yes,true,,high,
+S099,1.1,yes,true,,high,
+S100,1.1,yes,false,no,high,
+S101,1.1,yes,true,,high,
+S102,1.1,yes,true,,high,
+S103,1.1,yes,false,yes,high,
+S104,1.1,yes,true,,high,
+S105,1.1,yes,true,,low,
+S106,1.1,yes,true,,high,
+S107,1.1,yes,false,no,high,
+S108,1.1,yes,true,,high,
+S109,1.1,yes,false,no,high,
+S110,1.1,yes,false,yes,high,
+S111,1.1,yes,false,yes,high,
+S112,1.1,yes,true,,high,
+S113,1.1,yes,false,no,high,
+S114,1.1,yes,true,,high,
+S115,1.1,yes,false,yes,high,
+S116,1.1,yes,true,,high,
+S117,1.1,yes,true,,low,pattern over the workspace packages; they define test
+S118,1.1,yes,true,,high,
+S119,1.1,yes,true,,low,in the FaSelectInput folder the rule is about
+S120,1.1,yes,true,,high,
+S121,1.1,yes,true,,high,
+S122,1.1,yes,true,,high,
+S123,1.1,yes,true,,high,
+S124,1.1,yes,true,,high,
+S125,1.1,yes,true,,high,
